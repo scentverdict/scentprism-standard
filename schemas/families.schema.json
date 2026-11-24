@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Family (an item of data/families.json)",
+  "description": "One of the ten broad smell families. A family's value on a note is the highest of its facets' scores, worked out, never stored.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "key",
+      "name",
+      "facets",
+      "basis"
+    ],
+    "properties": {
+      "key": {
+        "type": "string",
+        "pattern": "^family:[a-z0-9][a-z0-9._-]*$"
+      },
+      "name": {
+        "type": "string"
+      },
+      "short_label": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "summary": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "definition": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "colour": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "facets": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^facet:[a-z0-9][a-z0-9._-]*$"
+        }
+      },
+      "basis": {
+        "const": "set"
+      }
+    }
+  }
+}

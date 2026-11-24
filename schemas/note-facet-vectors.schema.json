@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Note facet vector (one line of data/note-facet-vectors.jsonl)",
+  "description": "A model's estimate of how strongly a note loads on each of the 34 facets, in the order of `index` in data/facets.json. Zeros are values. These are estimates, never measurements: `basis` is `guessed`, `tier` is the evidence tier the model had, and `model` names it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "key",
+    "scores",
+    "spreads",
+    "basis",
+    "tier",
+    "model",
+    "model_version"
+  ],
+  "properties": {
+    "key": {
+      "type": "string",
+      "pattern": "^note:[a-z0-9][a-z0-9._-]*$"
+    },
+    "scores": {
+      "type": "array",
+      "minItems": 34,
+      "maxItems": 34,
+      "items": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "spreads": {
+      "type": "array",
+      "minItems": 34,
+      "maxItems": 34,
+      "items": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 10
+      }
+    },
+    "confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "breadth": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "scored_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "basis": {
+      "const": "guessed"
+    },
+    "tier": {
+      "enum": [
+        "measured_materials",
+        "predicted_materials",
+        "reviews",
+        "notes_only",
+        "cited_evidence",
+        "language_model_alone"
+      ]
+    },
+    "model": {
+      "type": "string"
+    },
+    "model_version": {
+      "type": "string"
+    }
+  }
+}

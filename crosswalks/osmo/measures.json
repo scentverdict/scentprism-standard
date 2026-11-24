@@ -1,0 +1,772 @@
+{
+  "what": "Agreement between the ScentPrism Standard and the Osmo Scent Taxonomy, measured by the method in code/osmo_crosswalk.py. Route agreement, not accuracy.",
+  "osmo_taxonomy": {
+    "version": "v1.2",
+    "grand_families": 11,
+    "subfamilies": 63,
+    "descriptors": 138
+  },
+  "our_model": {
+    "families": 10,
+    "facets": 34,
+    "notes": 1858
+  },
+  "published_august_2026": {
+    "taxonomy": "Osmo v1.1 (11 grand families, 64 subfamilies)",
+    "our_model": "28 facets, 8 families",
+    "terms": 395,
+    "terms_resolved": 231,
+    "notes_with_vector": 224,
+    "family_against_grand_family": {
+      "agree": 126,
+      "of": 224,
+      "share": 0.56
+    },
+    "facet_against_subfamily": {
+      "agree": 110,
+      "of": 182,
+      "share": 0.6
+    }
+  },
+  "results": {
+    "v1.2": {
+      "example_rows": 395,
+      "distinct_terms": 390,
+      "terms_resolved": 267,
+      "terms_unresolved": 123,
+      "resolved_by": {
+        "alias": 43,
+        "exact_name": 218,
+        "stem_name": 6
+      },
+      "notes_used": 267,
+      "family_against_grand_family": {
+        "agree": 128,
+        "of": 267,
+        "share": 0.4794,
+        "groups": 10
+      },
+      "facet_against_subfamily": {
+        "agree": 115,
+        "of": 223,
+        "share": 0.5157,
+        "groups": 30
+      },
+      "grand_family_against_family": {
+        "agree": 143,
+        "of": 267,
+        "share": 0.5356,
+        "groups": 11
+      },
+      "subfamily_against_facet": {
+        "agree": 96,
+        "of": 250,
+        "share": 0.384,
+        "groups": 23
+      },
+      "per_our_family": {
+        "family:elemental": {
+          "n": 13,
+          "modal": "Mineral",
+          "agree": 3
+        },
+        "family:floral": {
+          "n": 24,
+          "modal": "Floral",
+          "agree": 17
+        },
+        "family:fresh": {
+          "n": 28,
+          "modal": "Citrus",
+          "agree": 8
+        },
+        "family:fruity": {
+          "n": 42,
+          "modal": "Fruity",
+          "agree": 35
+        },
+        "family:green": {
+          "n": 47,
+          "modal": "Green",
+          "agree": 15
+        },
+        "family:musk": {
+          "n": 28,
+          "modal": "Sweet/Balsamic",
+          "agree": 9
+        },
+        "family:spicy": {
+          "n": 10,
+          "modal": "Woody",
+          "agree": 6
+        },
+        "family:sweet": {
+          "n": 54,
+          "modal": "Sweet/Balsamic",
+          "agree": 19
+        },
+        "family:textural": {
+          "n": 2,
+          "modal": "Industrial",
+          "agree": 1
+        },
+        "family:woody": {
+          "n": 19,
+          "modal": "Woody",
+          "agree": 15
+        }
+      },
+      "per_osmo_subfamily": {
+        "Aldehydic": {
+          "n": 1,
+          "modal_facet": "facet:green",
+          "agree": 1
+        },
+        "Anisic": {
+          "n": 6,
+          "modal_facet": "facet:sweet_vanillic",
+          "agree": 3
+        },
+        "Appley/Peary": {
+          "n": 3,
+          "modal_facet": "facet:fruity",
+          "agree": 2
+        },
+        "Balsamic": {
+          "n": 5,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 3
+        },
+        "Barny/Fecal": {
+          "n": 2,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 1
+        },
+        "Berries": {
+          "n": 10,
+          "modal_facet": "facet:fruity",
+          "agree": 10
+        },
+        "Cedarwoody": {
+          "n": 1,
+          "modal_facet": "facet:dry_woody",
+          "agree": 1
+        },
+        "Chemical/Solventy": {
+          "n": 5,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 1
+        },
+        "Cherry/Almondy": {
+          "n": 2,
+          "modal_facet": "facet:fruity",
+          "agree": 1
+        },
+        "Citrus Cologne": {
+          "n": 4,
+          "modal_facet": "facet:white_floral",
+          "agree": 2
+        },
+        "Coumarinic": {
+          "n": 5,
+          "modal_facet": "facet:tobacco_hay",
+          "agree": 3
+        },
+        "Driftwoody": {
+          "n": 5,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 1
+        },
+        "Earthy": {
+          "n": 5,
+          "modal_facet": "facet:earthy",
+          "agree": 3
+        },
+        "Floral": {
+          "n": 4,
+          "modal_facet": "facet:aromatic_herbal",
+          "agree": 2
+        },
+        "Fruity": {
+          "n": 3,
+          "modal_facet": "facet:fruity",
+          "agree": 1
+        },
+        "Gourmand": {
+          "n": 18,
+          "modal_facet": "facet:sweet_vanillic",
+          "agree": 6
+        },
+        "Grapefruity": {
+          "n": 1,
+          "modal_facet": "facet:citrus",
+          "agree": 1
+        },
+        "Greasy": {
+          "n": 3,
+          "modal_facet": "facet:green",
+          "agree": 1
+        },
+        "Green": {
+          "n": 6,
+          "modal_facet": "facet:aromatic_herbal",
+          "agree": 3
+        },
+        "Green Stemmy": {
+          "n": 13,
+          "modal_facet": "facet:green",
+          "agree": 11
+        },
+        "Hairy": {
+          "n": 1,
+          "modal_facet": "facet:animalic",
+          "agree": 1
+        },
+        "Herbal": {
+          "n": 5,
+          "modal_facet": "facet:green",
+          "agree": 2
+        },
+        "Industrial": {
+          "n": 6,
+          "modal_facet": "facet:cooling_mentholic",
+          "agree": 3
+        },
+        "Lactonic": {
+          "n": 5,
+          "modal_facet": "facet:lactonic",
+          "agree": 3
+        },
+        "Lavendery": {
+          "n": 3,
+          "modal_facet": "facet:aromatic_herbal",
+          "agree": 2
+        },
+        "Leathery": {
+          "n": 3,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 1
+        },
+        "Lemony/Limey": {
+          "n": 6,
+          "modal_facet": "facet:citrus",
+          "agree": 5
+        },
+        "Liquor-like": {
+          "n": 5,
+          "modal_facet": "facet:boozy",
+          "agree": 2
+        },
+        "Marine": {
+          "n": 6,
+          "modal_facet": "facet:aquatic_ozonic",
+          "agree": 5
+        },
+        "Metallic": {
+          "n": 3,
+          "modal_facet": "facet:mineral",
+          "agree": 2
+        },
+        "Mineral": {
+          "n": 1,
+          "modal_facet": "facet:sulphurous",
+          "agree": 1
+        },
+        "Minty": {
+          "n": 3,
+          "modal_facet": "facet:cooling_mentholic",
+          "agree": 2
+        },
+        "Muguet": {
+          "n": 2,
+          "modal_facet": "facet:floral",
+          "agree": 1
+        },
+        "Musky": {
+          "n": 1,
+          "modal_facet": "facet:clean_musk",
+          "agree": 1
+        },
+        "Nutty": {
+          "n": 7,
+          "modal_facet": "facet:nutty",
+          "agree": 5
+        },
+        "Orange/Mandarin": {
+          "n": 2,
+          "modal_facet": "facet:citrus",
+          "agree": 2
+        },
+        "Oudy": {
+          "n": 2,
+          "modal_facet": "facet:dry_woody",
+          "agree": 2
+        },
+        "Peachy": {
+          "n": 6,
+          "modal_facet": "facet:fruity",
+          "agree": 4
+        },
+        "Powdery": {
+          "n": 7,
+          "modal_facet": "facet:clean_musk",
+          "agree": 2
+        },
+        "Resinous/Piney": {
+          "n": 7,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 2
+        },
+        "Roasted": {
+          "n": 2,
+          "modal_facet": "facet:animalic",
+          "agree": 1
+        },
+        "Rosy": {
+          "n": 13,
+          "modal_facet": "facet:floral",
+          "agree": 4
+        },
+        "Smoldering": {
+          "n": 6,
+          "modal_facet": "facet:smoky",
+          "agree": 2
+        },
+        "Spicy": {
+          "n": 10,
+          "modal_facet": "facet:warm_spice",
+          "agree": 6
+        },
+        "Starchy": {
+          "n": 14,
+          "modal_facet": "facet:nutty",
+          "agree": 6
+        },
+        "Sulfury": {
+          "n": 3,
+          "modal_facet": "facet:sulphurous",
+          "agree": 2
+        },
+        "Tropical": {
+          "n": 8,
+          "modal_facet": "facet:fruity",
+          "agree": 4
+        },
+        "Violetty/Orris": {
+          "n": 1,
+          "modal_facet": "facet:fruity",
+          "agree": 1
+        },
+        "Wet": {
+          "n": 10,
+          "modal_facet": "facet:aquatic_ozonic",
+          "agree": 3
+        },
+        "White Floral": {
+          "n": 8,
+          "modal_facet": "facet:white_floral",
+          "agree": 5
+        },
+        "Woody": {
+          "n": 1,
+          "modal_facet": "facet:earthy",
+          "agree": 1
+        },
+        "Yeasty/Fermented": {
+          "n": 8,
+          "modal_facet": "facet:boozy",
+          "agree": 4
+        }
+      }
+    },
+    "v1.1_examples_on_current_standard": {
+      "example_rows": 399,
+      "distinct_terms": 395,
+      "terms_resolved": 268,
+      "terms_unresolved": 127,
+      "resolved_by": {
+        "alias": 43,
+        "exact_name": 219,
+        "stem_name": 6
+      },
+      "notes_used": 268,
+      "family_against_grand_family": {
+        "agree": 128,
+        "of": 268,
+        "share": 0.4776,
+        "groups": 10
+      },
+      "facet_against_subfamily": {
+        "agree": 115,
+        "of": 221,
+        "share": 0.5204,
+        "groups": 30
+      },
+      "grand_family_against_family": {
+        "agree": 144,
+        "of": 268,
+        "share": 0.5373,
+        "groups": 12
+      },
+      "subfamily_against_facet": {
+        "agree": 96,
+        "of": 250,
+        "share": 0.384,
+        "groups": 23
+      },
+      "per_our_family": {
+        "family:elemental": {
+          "n": 13,
+          "modal": "Mineral",
+          "agree": 3
+        },
+        "family:floral": {
+          "n": 24,
+          "modal": "Floral",
+          "agree": 17
+        },
+        "family:fresh": {
+          "n": 29,
+          "modal": "Citrus",
+          "agree": 8
+        },
+        "family:fruity": {
+          "n": 42,
+          "modal": "Fruity",
+          "agree": 35
+        },
+        "family:green": {
+          "n": 47,
+          "modal": "Green",
+          "agree": 15
+        },
+        "family:musk": {
+          "n": 28,
+          "modal": "Sweet/Balsamic",
+          "agree": 9
+        },
+        "family:spicy": {
+          "n": 10,
+          "modal": "Woody",
+          "agree": 6
+        },
+        "family:sweet": {
+          "n": 54,
+          "modal": "Sweet/Balsamic",
+          "agree": 19
+        },
+        "family:textural": {
+          "n": 2,
+          "modal": "Industrial",
+          "agree": 1
+        },
+        "family:woody": {
+          "n": 19,
+          "modal": "Woody",
+          "agree": 15
+        }
+      },
+      "per_osmo_subfamily": {
+        "Aldehydic": {
+          "n": 1,
+          "modal_facet": "facet:green",
+          "agree": 1
+        },
+        "Anisic": {
+          "n": 6,
+          "modal_facet": "facet:sweet_vanillic",
+          "agree": 3
+        },
+        "Appley/Peary": {
+          "n": 3,
+          "modal_facet": "facet:fruity",
+          "agree": 2
+        },
+        "Balsamic": {
+          "n": 5,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 3
+        },
+        "Barny/Fecal": {
+          "n": 2,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 1
+        },
+        "Berries": {
+          "n": 10,
+          "modal_facet": "facet:fruity",
+          "agree": 10
+        },
+        "Cedarwoody": {
+          "n": 1,
+          "modal_facet": "facet:dry_woody",
+          "agree": 1
+        },
+        "Chemical/Solventy": {
+          "n": 5,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 1
+        },
+        "Cherry/Almondy": {
+          "n": 2,
+          "modal_facet": "facet:fruity",
+          "agree": 1
+        },
+        "Citrus Cologne": {
+          "n": 4,
+          "modal_facet": "facet:white_floral",
+          "agree": 2
+        },
+        "Coumarinic": {
+          "n": 5,
+          "modal_facet": "facet:tobacco_hay",
+          "agree": 3
+        },
+        "Driftwoody": {
+          "n": 5,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 1
+        },
+        "Earthy": {
+          "n": 5,
+          "modal_facet": "facet:earthy",
+          "agree": 3
+        },
+        "Floral": {
+          "n": 4,
+          "modal_facet": "facet:aromatic_herbal",
+          "agree": 2
+        },
+        "Fruity": {
+          "n": 3,
+          "modal_facet": "facet:fruity",
+          "agree": 1
+        },
+        "Gourmand": {
+          "n": 16,
+          "modal_facet": "facet:sweet_vanillic",
+          "agree": 6
+        },
+        "Grapefruity": {
+          "n": 1,
+          "modal_facet": "facet:citrus",
+          "agree": 1
+        },
+        "Greasy": {
+          "n": 3,
+          "modal_facet": "facet:green",
+          "agree": 1
+        },
+        "Green": {
+          "n": 6,
+          "modal_facet": "facet:aromatic_herbal",
+          "agree": 3
+        },
+        "Green Stemmy": {
+          "n": 13,
+          "modal_facet": "facet:green",
+          "agree": 11
+        },
+        "Hairy": {
+          "n": 1,
+          "modal_facet": "facet:animalic",
+          "agree": 1
+        },
+        "Herbal": {
+          "n": 5,
+          "modal_facet": "facet:green",
+          "agree": 2
+        },
+        "Industrial": {
+          "n": 6,
+          "modal_facet": "facet:cooling_mentholic",
+          "agree": 3
+        },
+        "Lactonic": {
+          "n": 5,
+          "modal_facet": "facet:lactonic",
+          "agree": 3
+        },
+        "Lavendery": {
+          "n": 3,
+          "modal_facet": "facet:aromatic_herbal",
+          "agree": 2
+        },
+        "Leathery": {
+          "n": 3,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 1
+        },
+        "Lemony/Limey": {
+          "n": 6,
+          "modal_facet": "facet:citrus",
+          "agree": 5
+        },
+        "Liquor-like": {
+          "n": 5,
+          "modal_facet": "facet:boozy",
+          "agree": 2
+        },
+        "Marine": {
+          "n": 6,
+          "modal_facet": "facet:aquatic_ozonic",
+          "agree": 5
+        },
+        "Metallic": {
+          "n": 3,
+          "modal_facet": "facet:mineral",
+          "agree": 2
+        },
+        "Mineral": {
+          "n": 1,
+          "modal_facet": "facet:sulphurous",
+          "agree": 1
+        },
+        "Minty": {
+          "n": 3,
+          "modal_facet": "facet:cooling_mentholic",
+          "agree": 2
+        },
+        "Muguet": {
+          "n": 2,
+          "modal_facet": "facet:floral",
+          "agree": 1
+        },
+        "Musky": {
+          "n": 1,
+          "modal_facet": "facet:clean_musk",
+          "agree": 1
+        },
+        "Nutty": {
+          "n": 7,
+          "modal_facet": "facet:nutty",
+          "agree": 5
+        },
+        "Orange/Mandarin": {
+          "n": 2,
+          "modal_facet": "facet:citrus",
+          "agree": 2
+        },
+        "Oudy": {
+          "n": 2,
+          "modal_facet": "facet:dry_woody",
+          "agree": 2
+        },
+        "Peachy": {
+          "n": 6,
+          "modal_facet": "facet:fruity",
+          "agree": 4
+        },
+        "Powdery": {
+          "n": 7,
+          "modal_facet": "facet:clean_musk",
+          "agree": 2
+        },
+        "Resinous/Piney": {
+          "n": 7,
+          "modal_facet": "facet:amber_resinous",
+          "agree": 2
+        },
+        "Roasted": {
+          "n": 2,
+          "modal_facet": "facet:animalic",
+          "agree": 1
+        },
+        "Rosy": {
+          "n": 13,
+          "modal_facet": "facet:floral",
+          "agree": 4
+        },
+        "Smoldering": {
+          "n": 6,
+          "modal_facet": "facet:smoky",
+          "agree": 2
+        },
+        "Spicy": {
+          "n": 10,
+          "modal_facet": "facet:warm_spice",
+          "agree": 6
+        },
+        "Starchy": {
+          "n": 14,
+          "modal_facet": "facet:nutty",
+          "agree": 6
+        },
+        "Sulfury": {
+          "n": 3,
+          "modal_facet": "facet:sulphurous",
+          "agree": 2
+        },
+        "Sweet": {
+          "n": 2,
+          "modal_facet": "facet:lactonic",
+          "agree": 1
+        },
+        "Tropical": {
+          "n": 8,
+          "modal_facet": "facet:fruity",
+          "agree": 4
+        },
+        "Violetty/Orris": {
+          "n": 1,
+          "modal_facet": "facet:fruity",
+          "agree": 1
+        },
+        "Wet": {
+          "n": 10,
+          "modal_facet": "facet:aquatic_ozonic",
+          "agree": 3
+        },
+        "White Floral": {
+          "n": 8,
+          "modal_facet": "facet:white_floral",
+          "agree": 5
+        },
+        "Woody": {
+          "n": 1,
+          "modal_facet": "facet:earthy",
+          "agree": 1
+        },
+        "Yeasty/Fermented": {
+          "n": 8,
+          "modal_facet": "facet:boozy",
+          "agree": 4
+        }
+      }
+    }
+  },
+  "osmo_grand_families_without_a_fit": [],
+  "osmo_subfamilies_without_a_fit": [
+    "Animalic Others",
+    "Cassis",
+    "Citrus Others",
+    "Cucumbery/Violet Leaf",
+    "Floral Others",
+    "Fruity Others",
+    "Grassy",
+    "Green Others",
+    "Green Pineappley",
+    "Herbal Others",
+    "Industrial/Mechanical Others",
+    "Mimosic",
+    "Mineral Others",
+    "Ozonic/Electric",
+    "Sandalwoody",
+    "Skin-like",
+    "Soulful Others",
+    "Woody Others"
+  ],
+  "osmo_subfamilies_with_four_or_more_notes": 30,
+  "mapping_rows": {
+    "descriptor": 70,
+    "example_term": 267,
+    "grand_family": 11,
+    "subfamily": 45
+  },
+  "mapping_rows_by_how_made": {
+    "alias": 44,
+    "exact_name": 220,
+    "fitted": 56,
+    "stem_name": 73
+  }
+}

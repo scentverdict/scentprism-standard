@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data set, please cite it as below."
+type: dataset
+title: "The ScentPrism Standard"
+version: "0.1.0"
+date-released: 2026-11-24
+license: CC-BY-4.0
+url: "https://scentverdict.com"
+repository-code: "https://github.com/scentverdict/scentprism-standard"
+abstract: "An open taxonomy of smell for perfumery: notes, aliases, facets, families and browse groups, facet vectors labelled as model estimates, and a crosswalk to the Osmo Scent Taxonomy."
+authors:
+  - name: "ScentVerdict"
+    website: "https://scentverdict.com"
+keywords:
+  - perfumery
+  - olfaction
+  - taxonomy
+  - fragrance notes
