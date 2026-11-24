@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/osmoai/taxonomy",
+  "tag": "v1.2",
+  "commit": "fcd538b578e0a3c6261503380de03d0691b47344",
+  "commit_date": "2026-08-11T21:55:53Z",
+  "licence_as_printed": "Open Data Commons Open Database License (ODbL) v1.0, in LICENSE.md: \"(c) 2025-26 Osmo Lab, PBC\"; attribution must reference \"The Osmo Scent Taxonomy\" with a link to https://github.com/osmoai/taxonomy; share-alike; trademark note: \"Osmo\" and \"Osmo Scent Taxonomy\" are trademarks of Osmo, Inc.",
+  "files": {
+    "taxonomy.json": "data/taxonomy.json",
+    "taxonomy.xlsx": "data/taxonomy.xlsx",
+    "LICENSE.md": "LICENSE.md",
+    "README.md": "README.md"
+  },
+  "fetched": "2026-11-24, through the GitHub contents API at the tag v1.2",
+  "head_of_main_when_fetched": "d5c91ba2d1a3f5128d96fe8ae53504903b070860 (2026-10-28, README link fix; the data files are those of v1.2)"
+}

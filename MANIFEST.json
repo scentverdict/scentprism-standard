@@ -1,0 +1,164 @@
+{
+  "release": "0.1.0",
+  "release_date": "2026-12-01",
+  "counts": {
+    "notes": 1858,
+    "families": 10,
+    "facets": 34,
+    "groups": 63,
+    "navigation": 41,
+    "umbrella": 22,
+    "aliases": 3738,
+    "memberships": 367
+  },
+  "files": {
+    "CHANGELOG.md": {
+      "sha256": "08da9db120c3957c2f3dbfca03f8f6f2cacc1b056e1e9d42453cd4de27763740",
+      "bytes": 596
+    },
+    "CITATION.cff": {
+      "sha256": "7a6770e5d12c5397f5df0afffb933301b725f863d95dc358753dcc878d03152f",
+      "bytes": 630
+    },
+    "LICENSE-CODE": {
+      "sha256": "01c4681d93b0af307dc52fb9aea3e2678ce32f7003aa0536ce9a5b1f0292352e",
+      "bytes": 1082
+    },
+    "LICENSE-DATA": {
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "bytes": 18657
+    },
+    "LICENSE.md": {
+      "sha256": "000329a9497b8b45547989aa154a2ef6ca4063dd12b367ec8173958b67e24c9e",
+      "bytes": 703
+    },
+    "README.md": {
+      "sha256": "f3504b4d2cdaf8851d4468243f26e76c771ac4f25dce4e4fd326137175dfdcb5",
+      "bytes": 7243
+    },
+    "code/osmo_crosswalk.py": {
+      "sha256": "2fb4391fbe8faf3091077733684c7af138e170f08c4793e18ef325b789ce98d8",
+      "bytes": 30118
+    },
+    "crosswalks/osmo/CROSSWALK.md": {
+      "sha256": "f960acb16df63d68f99836fca6a502b4af6727147ac23f16e15151f58937cfe3",
+      "bytes": 56007
+    },
+    "crosswalks/osmo/LICENSE": {
+      "sha256": "77d2692c3d64efdd4db18dce2407699baf62930e2b50d6e5ed90b48acf16b7c1",
+      "bytes": 25289
+    },
+    "crosswalks/osmo/README.md": {
+      "sha256": "1815a126284f9720d69f07936a27505334ec158f1f4f0af8dc9c7b4898a8e940",
+      "bytes": 7285
+    },
+    "crosswalks/osmo/confusion-family.csv": {
+      "sha256": "79bf6ca1f025aaefd9b6d1578d06ba663396571ca060e2353b0b4c310eee668c",
+      "bytes": 646
+    },
+    "crosswalks/osmo/confusion-subfamily-facet.csv": {
+      "sha256": "ec1835e21cf509f422c903d22dc2c985952ce77c0b35f0875f8968847367a321",
+      "bytes": 5617
+    },
+    "crosswalks/osmo/measures.json": {
+      "sha256": "2f1dd0e89d22865f452ef9b305c1a2f488b4bfc0de8f0c5bf4afae01bb1b6b7c",
+      "bytes": 17763
+    },
+    "crosswalks/osmo/osmo-v1.2-to-scentprism.sssom.tsv": {
+      "sha256": "92933993f6f8da83be2996a8d96fa61fd28aa8c9a8a1c3a84a4f5b459c5760a8",
+      "bytes": 90039
+    },
+    "crosswalks/osmo/source/LICENSE.md": {
+      "sha256": "5ebef9fdd7bdf3ee5d243a630855c5cbf8190d0767054b6814f64847681f2f15",
+      "bytes": 1565
+    },
+    "crosswalks/osmo/source/SOURCE.json": {
+      "sha256": "1010def91636ee2b3643ab506f4e06c79c558ead9568c85faade559f0f656bf6",
+      "bytes": 878
+    },
+    "crosswalks/osmo/source/osmo-examples-v1.1.csv": {
+      "sha256": "361300d371790abadcbd2ee1b2f644340ae49be156e626f0cd6c2ceff4e5f5b9",
+      "bytes": 22081
+    },
+    "crosswalks/osmo/source/osmo-examples-v1.2.csv": {
+      "sha256": "c3657cac0655e27c7a03ac20913b4bdab94f8df2b6245ce6c197ba8f62334be6",
+      "bytes": 21929
+    },
+    "crosswalks/osmo/source/taxonomy.json": {
+      "sha256": "3181c43e9d094235eb2125b3301d6d323b1337acea5eaa4242e2e3d3e3493b2d",
+      "bytes": 6630
+    },
+    "crosswalks/osmo/source/taxonomy.xlsx": {
+      "sha256": "0abe1b1fe84fdbed404c83fff74b7cbae1815754d46f2e22499922ef48ba6aac",
+      "bytes": 35538
+    },
+    "crosswalks/osmo/unresolved-terms.csv": {
+      "sha256": "d33e32185de7a595da9d995b67fe1735a368a7a989c2b0e684c656e6fe297e4a",
+      "bytes": 3521
+    },
+    "data/browse-groups.json": {
+      "sha256": "274d4e47f52cf64093aa9958b211524ea87c6451a15f4eaf47b1c7895205970f",
+      "bytes": 22648
+    },
+    "data/facets.json": {
+      "sha256": "86e92686deda9da2b43f6da2e5abcea5477941394977530af01e6e3a3c03d35d",
+      "bytes": 22498
+    },
+    "data/families.json": {
+      "sha256": "ae642cce0399509a9b86f1e51d4615ed35786ffd7b26660968ff68d5cfff747f",
+      "bytes": 7990
+    },
+    "data/note-facet-vectors.jsonl": {
+      "sha256": "27c6d19becf83020d009270c7ddc0f682022426f12303d10b8bc3bbebebda160",
+      "bytes": 1022464
+    },
+    "data/notes.jsonl": {
+      "sha256": "7f98ef4aa2a8e821073d2522012ba8b4beeabf3cad8873aee19b782b5fd0ec36",
+      "bytes": 713465
+    },
+    "docs/changelog-and-versions.md": {
+      "sha256": "187b5267cf273b7fece9787d7f56f02a3245219bcd278ba12f26351ecb1d2e32",
+      "bytes": 1392
+    },
+    "docs/facet-vectors.md": {
+      "sha256": "6cab91f8d936ddc5b89a11db56e58c00c1ac4d35041bf5fde23eb76c6a99d1bf",
+      "bytes": 2807
+    },
+    "docs/files.md": {
+      "sha256": "e95b058d0c9b5472261c8c153b2f48d68c160d8552e4b9efa147985cbfa1897f",
+      "bytes": 5159
+    },
+    "docs/labels.md": {
+      "sha256": "6c33b929779ace6fc01a09eef329265226c875640ba5d14136eff304ec29e357",
+      "bytes": 2714
+    },
+    "docs/model.md": {
+      "sha256": "a584841ca8a075247032f508ca349def0f16fb9bc8f0139636c34e20ed76c057",
+      "bytes": 3052
+    },
+    "docs/osmo-crosswalk.md": {
+      "sha256": "a8de2a54830f17cb8c53c0e52bca5fb582dd78629a395c16217c699a5d605993",
+      "bytes": 5592
+    },
+    "schemas/browse-groups.schema.json": {
+      "sha256": "4dfc2d468ba4a7e55f1ec5fb21c1721af6d9c32f0453c99d870f3122f9d6856a",
+      "bytes": 1409
+    },
+    "schemas/facets.schema.json": {
+      "sha256": "d52a77dc375b78c84971d9ba56c2008c6e2c43441750ad1ac813a717049f7db7",
+      "bytes": 1251
+    },
+    "schemas/families.schema.json": {
+      "sha256": "83cf71cca2cdfdc0dc9bc7e678f9db6ed1f7a7f02e80496a06bdd2f2f7bfd92c",
+      "bytes": 1245
+    },
+    "schemas/note-facet-vectors.schema.json": {
+      "sha256": "eb7820cd4fd7b284de2a04d2411caef8bfe83abc7202986429774f6466ac9f79",
+      "bytes": 1757
+    },
+    "schemas/notes.schema.json": {
+      "sha256": "010dd06aac5982346b4da581d3032e0acfd076f03e0193323b01c90fb3e60dff",
+      "bytes": 1981
+    }
+  }
+}

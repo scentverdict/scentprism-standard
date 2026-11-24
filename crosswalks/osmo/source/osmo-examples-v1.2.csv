@@ -1,0 +1,396 @@
+grand_family,subfamily_mandatory,subfamily_optional,descriptors,object_smell
+Animalic,Barny/Fecal,,,Fecal
+Animalic,Barny/Fecal,Leathery,"Sweaty, Hay/Tobacco-like",Horsey
+Animalic,Barny/Fecal,Leathery,"Marine, Mineral, Seediesque, Kashmiry/Wooly",Ambergris
+Animalic,Barny/Fecal,Fruity,,Civetty
+Animalic,Barny/Fecal,,,Manure
+Animalic,Barny/Fecal,Leathery,Musky,Deer Musc
+Animalic,Hairy,Gourmand,"Baby-like, [Clean]",Cashmeran Wool
+Animalic,Hairy,Woody,"Musky, Cedarwoody",Cashmeran Wool
+Animalic,Hairy,Greasy,Herbal,Costus
+Animalic,Musky,Powdery,Hairy,"Tonalid, Galaxolide"
+Animalic,Hairy,Wet,"Musty, Greasy, Ozonic",Dog (Wet)
+Animalic,Industrial,,"Ureal, Cheesy, [Strong/Pungent/Sharp]",Ammonia
+Animalic,Industrial,Cassis,Ureal,Urine
+Animalic,Leathery,,"Overripe, Meaty",Game
+Animalic,Leathery,,,Leather
+Animalic,Leathery,Resinous/Piney,Balsamic,Labdanumy (and Ciste)
+Animalic,Leathery,Barny/Fecal,,Castoreum
+Animalic,Smoldering,Greasy,"Roasted, Smoky",Bacon
+Animalic,Yeasty/Fermented,Nutty,"Cheesy, Ureal",Cheese
+Animalic,Sulfury,Mineral,"Alliaceous, Cassis, Sweaty","Garlic, Onion"
+Animalic,Sulfury,,"Gassy, Overripe, Artichoky",Egg (Rotten)
+Citrus,Citrus Cologne,Floral,"Herbal, Orange-Blossomy",Neroli
+Citrus,Citrus Cologne,Green Stemmy,"Pyrazinic, Floral",Petitgrain
+Citrus,Citrus Cologne,Lemony/Limey,"Floral, Tea-like",Bergamotty
+Citrus,Herbal,Lemony/Limey,"Lemongrassy, Rosy, Artichoky",Citronella
+Citrus,Grapefruity,Sulfury,Grapefruity,Grapefruit
+Citrus,Lemony/Limey,,"Lemony, Herbal",Citral
+Citrus,Lemony/Limey,,Lemony,Lemon
+Citrus,Lemony/Limey,,"Limey, Green, Turpentiny",Lime
+Citrus,Lemony/Limey,Spicy,"Limey, Cinnamic",Cola
+Citrus,Orange/Mandarin,,Orangey,Orange
+Citrus,Orange/Mandarin,,"Mandariny, Yuzuy",Mandarin Tangerin
+Citrus,Rosy,Herbal,Medicinal,Geranium
+Citrus,Orange/Mandarin,,"Mandariny, Yuzuy, Sweet",Tangerine
+Floral,Anisic,Powdery,[Dry],Hawthorn
+Floral,Chemical/Solventy,,Inky,Ink
+Floral,Chemical/Solventy,,"Inky, Baby-like",Salicylates
+Floral,Powdery,Green,Inky,Clover
+Floral,Fruity,Coumarinic,"Turpentiny, Thujony",Marigold
+Floral,Spicy,Woody,Peppery,Rosewood
+Floral,Green Stemmy,White Floral,"Tuberosy, Earthy",Narcissus (Absolute)
+Floral,Industrial,Chemical/Solventy,"Jasminy, Barny/Fecal",Indole
+Floral,Muguet,Chemical/Solventy,Rubbery/Olivy,Cyclamen Aldehyde
+Floral,Muguet,Wet,"Foliaged, Fruity, Peppery, Green",Freesia
+Floral,Muguet,Wet,"Grassy, Appley, Peary",Lily of the Valley=Muguet
+Floral,Peachy,White Floral,Violetty,Osmanthus
+Floral,Powdery,Rosy,"Medicinal, Sweet",Iris Blossom
+Floral,Powdery,Anisic,"Leathery, Honey-like",Mimosa
+Floral,Rosy,Anisic,"Powdery, Fruity, Baby-like","Cherry Blossom, Apple Blossom, Almond Blossom, Plum Blossom, Waterlilies"
+Floral,Rosy,Citrus,"Inky, Medicinal",Frangipani
+Floral,Rosy,Wet,Citrus,Magnolia
+Floral,Rosy,Spicy,"Clovy, Carnation/Lily-like",Carnation
+Floral,White Floral,Spicy,"Rubbery/Olivy, Green",Casablanca Lily
+Floral,Rosy,Lemony/Limey,"Herbal, Artichoky",Geranium
+Floral,Rosy,Wet,"Foliaged, Peachy",Freesia
+Floral,Rosy,Green Stemmy,"Earthy, Honey-like",Hyacinth
+Floral,Rosy,Earthy,Sweet,Lilac
+Floral,Rosy,Powdery,"Green, Honey-like",Linden Blossom
+Floral,Rosy,Anisic,"Green, Powdery",Lotus
+Floral,Rosy,Chemical/Solventy,Wet,Peony
+Floral,Rosy,Lemony/Limey,"Grassy, Spicy, Peachy",Roses
+Floral,Violetty/Orris,Powdery,Lipsticky,Cosmetic
+Floral,Violetty/Orris,Woody,"Sweet, Lipsticky",Candies (Violet)
+Floral,White Floral,Lactonic,"Jasminy, Green, [Soft/Velvety]",Gardenia
+Floral,White Floral,,"Jasminy, Fruity, Wet, Green",Honeysuckle
+Floral,White Floral,,"Jasminy, Green, Fruity",Jasmine
+Floral,White Floral,,"Jasminy, Tuberosy, Green, Fruity",Tiare
+Floral,White Floral,Tropical,"Jasminy, Lactonic, Fruity",Monoi
+Floral,Citrus Cologne,White Floral,"Green, Tuberosy, Orange-Blossomy",Orange Flower
+Floral,White Floral,Earthy,"Tuberosy, Buttery, Green",Tuberose
+Floral,White Floral,Lactonic,"Jasminy, Green, Tuberosy",Jasmine (Sambac)
+Floral,White Floral,Spicy,"Lipsticky, Tuberosy, Medicinal",Ylang Ylang
+Floral,Driftwoody,White Floral,"Jasminy, Green, Wet",OSMO 4467
+Floral,Driftwoody,Starchy,"Ricey, Muguet, Anisic",OSMO 780
+Floral,Green,Woody,"Fruity, Hay/Tobacco-like",Chrysanthemum
+Floral,Aldehydic,White Floral,"Lactonic, Violetty, Animalic, Soapy",Chanel No5
+Fruity,Green,Aldehydic,,Carrot (Fresh)
+Fruity,Appley/Peary,,Appley,Apple
+Fruity,Appley/Peary,,"Appley, Green, Grassy",Apple (Green)
+Fruity,Appley/Peary,Wet,"Appley, Peary, [Lumpy]",Pear
+Fruity,Berries,Cassis,"Sulfury, Green, Figgy/Tomato Leaf",Blackcurrant
+Fruity,Berries,,"Raspberric, Earthy",Blackberry
+Fruity,Berries,,"Grapy, Strawberric, Cranberric",Blueberry
+Fruity,Berries,,Cranberric,Cranberry
+Fruity,Berries,Woody,"Cranberric, Grapy",Pommegranate
+Fruity,Berries,,Grapy,Grape
+Fruity,Berries,Peachy,"Dried Fruity, Liquor-like",Prune
+Fruity,Berries,,Raspberric,Raspberry
+Fruity,Berries,,"Cranberric, Acidic/Sour, Rhubarby",Redcurrant
+Fruity,Berries,Green,Strawberric,Strawberry
+Fruity,Starchy,,Tomato Pulpy,"Tomato Juice, Pizza Sauce, Umami"
+Fruity,Cherry/Almondy,,Cherry/Almondy,Cherry
+Fruity,Floral,Rosy,"Rosy, Wet, Sulfury, Peary",Lychee
+Fruity,Gourmand,Gourmand,"Sugary Brown, Dried Fruity",Date
+Fruity,Gourmand,Gourmand,"Dried Fruity, Sugary Brown",Fruit (Candied)
+Fruity,Gourmand,Gourmand,"Sugary Brown, Dried Fruity",Fig (Dry)
+Fruity,Gourmand,Gourmand,"Sugary Brown, Honey-like, Dried Fruity, Apricotty",Jammy
+Fruity,Green,,"Rhubarby, Acidic/Sour",Rhubarb
+Fruity,Woody,Industrial,Medicinal,Beetroot
+Fruity,Lactonic,Lactonic,"Tropical, Coconutty",Coconut
+Fruity,Liquor-like,Liquor-like,Oaky,Cognac
+Fruity,Liquor-like,Liquor-like,"Woody, Herbal",Davana
+Fruity,Liquor-like,Woody,Sweet,Liquor
+Fruity,Woody,Liquor-like,Herbal,Davana
+Fruity,Peachy,Lactonic,"Strawberric, [Fibery/Textural]",Apricot
+Fruity,Peachy,Appley/Peary,"Floral, Lactonic",Nectarine
+Fruity,Peachy,Lactonic,"Orangey, Mango-like",Peach
+Fruity,Peachy,Green,"Acidic/Sour, Honey-like",Plum
+Fruity,Starchy,,Banana-like,Banana (Skin)
+Fruity,Starchy,Gourmand,"Nutty, Aldehydic",Carrot Puree
+Fruity,Starchy,,"Sweet, Slimy, Earthy",Eggplant
+Fruity,Starchy,Nutty,Green,"Pumpkin, Squash, Zucchini"
+Fruity,Berries,Sulfury,"Cassis, Raspberric",Blackcurrant
+Fruity,Green,Sulfury,"Cassis, Ureal, Weedy",Boxwood
+Fruity,Green,,Cassis,Sauvignon Blanc
+Animalic,Sulfury,,"Ureal, Cassis, Sweaty",Skunk
+Animalic,Sulfury,Green,"Ureal, Weedy, Industrial",Cat Urine
+Fruity,Tropical,Lactonic,"Overripe, Vanillic",Durian
+Fruity,Tropical,Tropical,Tutti Fruity,Fruit Punch
+Fruity,Tropical,Appley/Peary,"Overripe, Cinnamic, Strawberric",Guava
+Fruity,Tropical,Peachy,Mango-like,Mango
+Fruity,Tropical,,"Overripe, Mango-like, Melony, Slimy",Papaya
+Fruity,Tropical,Orange/Mandarin,"Mango-like, Sulfury, Acidic/Sour",Passion Fruit
+Fruity,Tropical,Green Pineappley,"Pineappley, Strawberric",Pineapple
+Fruity,Wet,Gourmand,Melony,Cantaloupe
+Fruity,Wet,,"Melony, Foliaged",Honeydew
+Fruity,Wet,Green,"Grassy, Green Pineappley, Strawberric",Kiwi
+Fruity,Wet,Green Pineappley,"Ozonic, Electric, Foliaged",Starfruit
+Fruity,Wet,,"Melony, Tomato Pulpy",Watermelon
+Fruity,Yeasty/Fermented,Woody,"Green Stemmy, Weedy",Beer
+Fruity,Yeasty/Fermented,Mineral,,Brandy
+Fruity,Yeasty/Fermented,Starchy,"Musty, Acidic/Sour, Mushroomy",Fermented
+Fruity,Yeasty/Fermented,Rosy,"Winey, Woody",Wine (Red)
+Fruity,Yeasty/Fermented,,"Acidic/Sour, Winey",Vinegar
+Fruity,Green Stemmy,Woody,"Spicy, [Heaty/Hot]",Chili
+Fruity,Gourmand,Wet,"Melony, Sweet",OSMO 391B
+Fruity,Starchy,Tropical,"Mango-like, Meaty",Jackfruit
+Fruity,Berries,Gourmand,"Tomato Pulpy, Dried Fruity",Persimmon
+Fruity,Tropical,Lactonic,"Pineappley, Coconutty, Liquor-like",Pina Colada
+Fruity,Appley/Peary,Gourmand,"Pineappley, Strawberric, Slimy",Cherimoya
+Fruity,Berries,Yeasty/Fermented,Tutti Fruity,Red Bull
+Green,Fruity,Wet,"Banana-like, Muguet",Hexenyl Acetate cis-3
+Green,Greasy,,"Grassy, Nutty",Olive Oil
+Green,Wet,Earthy,Grassy,Cut Grass
+Green,Floral,Wet,"Foliaged, Earthy, Herbal",Garden
+Green,Sulfury,Green Stemmy,"Herbal, Cinnamic",Shiso Leaf (Shisoy)
+Green,Green Stemmy,,Green Pea/Green Beany,Green Pea/Bean
+Green,Green Stemmy,,Artichoky,Artichoke
+Green,Green Stemmy,,Pyrazinic,Asparagus
+Green,Green Stemmy,,"Pyrazinic, Earthy, Wet",Pepper (Green)
+Green,Green Stemmy,,"Sulfury, Artichoky",Cabbage
+Green,Green Stemmy,Earthy,"Cinnamic, Aldehydic",Watercress
+Green,Green Stemmy,,Figgy/Tomato Leaf,Fig leaf
+Green,Green Stemmy,Earthy,"Green Pineappley, Pyrazinic",Galbanum
+Green,Green Stemmy,Green Pineappley,"Electric, Chemical/Solventy, Greasy",Galbanum (another grade)
+Green,Green Stemmy,Earthy,"Peppery, Wet, [Heaty/Hot]",Horseradish
+Green,Green Stemmy,Earthy,Grassy,Parsley
+Green,Green Stemmy,Sulfury,"Green Spinachy, Tea-like",Green Tea
+Green,Green Stemmy,,Artichoky,Vegetable
+Green,Herbal,Smoldering,"Weedy, Minty",Weed
+Green,Green Stemmy,,"Figgy/Tomato Leaf, Sulfury",Tomato Leaf
+Green,Resinous/Piney,Woody,Piney,Fir Tree (Coniferous)
+Green,Starchy,Metallic,"Slimy, Green Pea/Green Beany, Earthy",Potato (Raw)
+Green,Green Stemmy,,Celeric,Celery
+Green,Wet,,"Grassy, Strawberric, Appley",Kiwi
+Green,Wet,Greasy,"Melony, Artichoky, Green Spinachy",Leaf (Violet)
+Green,Wet,Green Stemmy,"Melony, Cucumbery/Violet Leaf",Cucumber
+Green,Wet,,"Foliaged, Floral",Lettuce
+Green,Wet,Earthy,Slimy,Pond
+Green,Wet,Herbal,"Fruity, Yeasty/Fermented, [Cold/Crisp/Fresh]",Margarita
+Green,Earthy,Wet,Starchy,Turnip (Cooked)
+Green,Aldehydic,Mineral,"Sweet, Soapy",Cilantro
+Herbal,Resinous/Piney,Leathery,Fruity,Labdanum
+Herbal,Industrial,Chemical/Solventy,"Turpentiny, Lemony, Limey",Turpentine
+Herbal,Resinous/Piney,Resinous/Piney,Turpentiny,Turpentine/Terpenes
+Herbal,Coumarinic,Fruity,Hay/Tobacco-like,Sage (Clary)
+Herbal,Coumarinic,,Hay/Tobacco-like,Hay
+Herbal,Powdery,Lavendery,"Coumarinic, Mossy, Resinous, Inky, Clovy",Fougery
+Herbal,Floral,,"Basilic/Oreganic, Medicinal","Marjoram, Oregano"
+Herbal,Fruity,,"Thujony, Artichoky",Armoise/Artemisia/Wormwood
+Herbal,Gourmand,,"Rubbery/Olivy, Fruity, Hay/Tobacco-like",Chamomille (Blue)
+Herbal,Lavendery,Industrial,"Medicinal, Fuel-like, Hay/Tobacco-like",Chamomile (Oil)
+Herbal,Fruity,Metallic,"Artichoky, Mango-like, Thujony",Tagette
+Herbal,Herbal,Herbal,"Fruity, Thujony","Sage (Dalmatian), Sage (White)"
+Herbal,Industrial,,"Medicinal, Camphoraceous","Camphor, Tiger Balm"
+Herbal,Industrial,Chemical/Solventy,"Medicinal, Fruity",Eucalyptus (Oil)
+Herbal,Industrial,Minty,Medicinal,Methyl Salicylate (Methylic)
+Herbal,Industrial,,"Turpentiny, Citrus",Cleaning Products
+Herbal,Industrial,Green Stemmy,Medicinal,Thyme
+Herbal,Lavendery,,Camphoraceous,Lavandin
+Herbal,Lavendery,,"Coumarinic, Fruity",Lavender
+Herbal,Lemony/Limey,,Lemongrassy,Lemongrass
+Herbal,Lemony/Limey,,"Lemongrassy, Gingery",Verbena
+Herbal,Minty,Chemical/Solventy,"Medicinal, [Cooling]",Menthol
+Herbal,Minty,Gourmand,"[Cooling], Green",Spearmint
+Herbal,Resinous/Piney,Green,"Camphoraceous, Turpentiny",Rosemary
+Herbal,Spicy,Woody,"Clovy, Thujony, Fruity",Laurel
+Herbal,Green,Anisic,"Basilic/Oreganic, Foliaged",Basil
+Herbal,Green,Anisic,"Aldehydic, Wet, Sweet",Chervil
+Herbal,Anisic,Green Stemmy,Sweet,Dill
+Herbal,Anisic,Green Stemmy,Basilic/Oreganic,Fennel
+Herbal,Green Stemmy,Anisic,,Tarragon
+Herbal,Minty,Green,"Medicinal, [Cooling]",Peppermint
+Herbal,Industrial,Minty,Medicinal,Wintergreen
+Herbal,Spicy,Woody,"Cuminic, Fruity",Caraway
+Herbal,Spicy,Woody,"Curry-like, Floral, Clovy, Cinnamic",Curry Masala
+Herbal,Spicy,Woody,"Nutmeggy, Peppery",Nutmeg
+Herbal,Floral,Fruity,"Peppery, Woody, Citrus",Pepper (Pink)
+Herbal,Woody,Spicy,Peppery,Pepper (Black)
+Herbal,Spicy,,"Peppery, Acidic/Sour",Mustard
+Herbal,Green,Sulfury,Alliaceous,"Chives, Scallions, Leek"
+Herbal,Minty,Industrial,Medicinal,Wintergreen
+Herbal,Anisic,,Basilic/Oreganic,Anethole
+Herbal,Fruity,Woody,Coumarinic,Immortelle
+Industrial,Citrus,Chemical/Solventy,"Turpentiny, Lemony, Limey, Fruity",Floor Cleaner
+Industrial,Chemical/Solventy,,,Plastic
+Industrial,Chemical/Solventy,,"Muguet, Fruity",Glue
+Industrial,Chemical/Solventy,,"Fruity, Fuel-like",Diesel
+Industrial,Chemical/Solventy,Spicy,"Medicinal, Rubbery/Olivy",Ether (Medical)
+Industrial,Chemical/Solventy,,Tutti Fruity,Ketones
+Industrial,Chemical/Solventy,,"Turpentiny, Fuel-like",Paint Thinner
+Industrial,Chemical/Solventy,Leathery,"Rubbery/Olivy, Tutti Fruity, Smoky",Rubber (Synthetic)
+Industrial,Greasy,,Waxy,Cold Wax
+Industrial,Mineral,Chemical/Solventy,"Chlorinated/Swimming Pool, Ozonic",Bleach (Chlorine)
+Industrial,Mineral,Smoldering,"Sulfury, Rubbery/Olivy, Gassy",Sulfur
+Industrial,Smoldering,Greasy,"Waxy, Rubbery/Olivy",Wax (Hot)
+Industrial,Chemical/Solventy,Resinous/Piney,Turpentiny,Terpentine/Terpenes
+Industrial,Sulfury,Metallic,Gassy,"Mercaptans, Tert-Butyl Mercaptan (TBM)"
+Industrial,Smoldering,Sulfury,"Rubbery/Olivy, Smoky, Spicy",Rubber (Burnt)
+Mineral,Marine,Wet,"Fishy/Sea Creatures, Ozonic",Low Tide
+Mineral,Fruity,Wet,Green,Dragonfruit
+Mineral,Anisic,Leathery,Sweet,Licorice (Black)
+Mineral,Anisic,Gourmand,,Anis Seeds
+Mineral,Aldehydic,Aldehydic,Soapy,Clean Soap
+Mineral,Aldehydic,Green,Foliaged,Fresh Air
+Mineral,Industrial,,"Rubbery/Olivy, Ozonic, Electric, Citrus",Nitriles
+Mineral,Marine,,Slimy,"Algae, Seaweed, Iodine"
+Mineral,Marine,Resinous/Piney,"Fishy/Sea Creatures, Pyrazinic",Shrimp
+Mineral,Marine,,"Fishy/Sea Creatures, Slimy","Fish, Low Tide"
+Mineral,Marine,Resinous/Piney,"Green, Herbal, Coconutty",Seabreeze
+Mineral,Marine,,,Salty
+Mineral,Marine,Industrial,"Ozonic, Electric",Ozone
+Mineral,Metallic,Smoldering,,Metal (Hot)
+Mineral,Metallic,,Meaty,Blood
+Mineral,Metallic,Metallic,[Cooling],Metal (Cold)
+Mineral,Wet,Green Stemmy,Slimy,Pond Snail
+Mineral,Wet,,,Water
+Mineral,Wet,Green Stemmy,"Earthy, Electric, Ozonic",Rain
+Mineral,Marine,,"Fishy/Sea Creatures, Slimy, Nutty",Seashells
+Mineral,Metallic,Greasy,"Meaty, [Cold/Crisp/Fresh], Animalic","Beef (Raw), Red Meat (Raw)"
+Mineral,Earthy,Metallic,"Wet, Slimy",Frog
+Mineral,Industrial,Chemical/Solventy,"Medicinal, Sweet, Methylic",Pharmacy (EU)
+Mineral,Metallic,Yeasty/Fermented,"Liquor-like, [Cold/Crisp/Fresh]",Vodka
+Mineral,Sulfury,Herbal,"Alliaceous, Animalic",Garlic
+Mineral,Herbal,Yeasty/Fermented,"Liquor-like, Metallic, Floral, Green",Tequila
+Soulful,Greasy,Nutty,Green,Avocado
+Soulful,Greasy,Aldehydic,"Meaty, Green Stemmy, Artichoky, Nutty",Chicken Soup
+Soulful,Greasy,Aldehydic,,Fat
+Soulful,Greasy,Lactonic,Meaty,Ham (Cooked)
+Soulful,Roasted,Greasy,"Pyrazinic, Slimy",Meat (Roasted)
+Soulful,Greasy,,Aldehydic,Beef (Boiled)
+Soulful,Smoldering,Woody,"Smoky, Greasy, Resinous",Ham (Smoked)
+Soulful,Starchy,,"Bready, Ricey",Bread
+Soulful,Starchy,,Nutty,Corn
+Soulful,Starchy,Roasted,Popcorny,Popcorn
+Soulful,Starchy,,"Roasted, Sugary Brown",Cereals
+Soulful,Starchy,Nutty,Lactonic,Potato (Cooked)
+Soulful,Starchy,Nutty,"Walnutty/Hazelnutty, Sweet, Earthy",Potato (Sweet)
+Soulful,Starchy,,"Ricey, Sweet",Rice (White)
+Soulful,Starchy,,Slimy,Dough (Raw Potato)
+Soulful,Yeasty/Fermented,Nutty,"Malty, Sweet",Malt
+Soulful,Starchy,Marine,Bready,Pretzel
+Soulful,Starchy,Nutty,[Lumpy],Quinoa
+Soulful,Starchy,Nutty,"Sweet, Bready, Plastery/Dusty",Yarn
+Soulful,Greasy,Yeasty/Fermented,"Aldehydic, Rubbery/Olivy, Buttery",Butter (Rancid)
+Soulful,Starchy,,"Papery, Slimy, Smoldering","Rice, Pasta"
+Sweet/Balsamic,Lactonic,Cherry/Almondy,"Cherry/Almondy, Milky, Vanillic",Almond Milk
+Sweet/Balsamic,Powdery,Musky,Hairy,Tonalid/Galaxolide
+Sweet/Balsamic,Anisic,Balsamic,Metallic,Myrrh
+Sweet/Balsamic,Balsamic,Liquor-like,Vanillic,Benzoin
+Sweet/Balsamic,Balsamic,Woody,"Vanillic, Spicy, Rubbery/Olivy",Bourbon (Vanilla)
+Sweet/Balsamic,Balsamic,Woody,"Peppery, Citrus",Elemi
+Sweet/Balsamic,Balsamic,Leathery,"Cinnamic, Resinous",Labdanum
+Sweet/Balsamic,Balsamic,Gourmand,"Leathery, Honey-like",Opoponax
+Sweet/Balsamic,Balsamic,Liquor-like,"Vanillic, Cinnamic",Balsam (Peru)
+Sweet/Balsamic,Chemical/Solventy,Leathery,Resinous,Styrax
+Sweet/Balsamic,Cherry/Almondy,Powdery,"Sweet, [Lumpy]",Marzipan
+Sweet/Balsamic,Coumarinic,Woody,"Hay/Tobacco-like, Fruity",Tobacco Box
+Sweet/Balsamic,Coumarinic,Gourmand,"Powdery, Vanillic, Cherry/Almondy",Tonka
+Sweet/Balsamic,Gourmand,Roasted,"Starchy, Smoldering",Bakery
+Sweet/Balsamic,Gourmand,Leathery,"Saffrony, Smoldering",OSMO 216
+Sweet/Balsamic,Gourmand,Gourmand,"Sugary Brown, Malty, Starchy",Toffee
+Sweet/Balsamic,Gourmand,Gourmand,Smoky,Sugar (Burnt)
+Sweet/Balsamic,Gourmand,Lactonic,"Sugary Brown, Milky, Butterscotch/Caramellic",Butterscotch/Caramel
+Sweet/Balsamic,Gourmand,Gourmand,"Sugary Brown, Maply","Maple Syrup, Maple Syrup Glaze"
+Sweet/Balsamic,Gourmand,Lactonic,"Chocolaty, Milky","Cocoa Powder, Hot Chocolate"
+Sweet/Balsamic,Gourmand,Woody,"Vanillic, Sweet, Rubbery/Olivy, Fruity",Vanilla Beans (Black)
+Sweet/Balsamic,Gourmand,Starchy,"Eggy, Fruity, Cherry/Almondy",Macaron
+Sweet/Balsamic,Gourmand,Gourmand,Vanillic,Vanillin
+Sweet/Balsamic,Gourmand,Gourmand,"Sugary Brown, [Lumpy]",Brown Sugar
+Sweet/Balsamic,Gourmand,Gourmand,"Dried Fruity, Honey-like, Sugary Brown, Slimy",Cream
+Sweet/Balsamic,Greasy,Lactonic,Buttery,Butter
+Sweet/Balsamic,Lactonic,Yeasty/Fermented,Milky,Yogurt
+Sweet/Balsamic,Lactonic,Nutty,"Yeasty/Fermented, Ureal, Cheesy",Cheese
+Sweet/Balsamic,Lactonic,Wet,"Milky, Coconutty",Coconut Milk
+Sweet/Balsamic,Lactonic,,Milky,Milk
+Sweet/Balsamic,Yeasty/Fermented,Liquor-like,"Woody, Appley, Peary, Vanillic",Whisky
+Sweet/Balsamic,Liquor-like,Woody,"Fruity, Vanillic, Sugary Brown",Rum (Dark)
+Sweet/Balsamic,Gourmand,Roasted,"Nutty, Sugary Brown",Praline
+Sweet/Balsamic,Gourmand,Powdery,"Vanillic, Coumarinic, Cherry/Almondy",Heliotrop Flower
+Sweet/Balsamic,Gourmand,Coumarinic,"Cherry/Almondy, Powdery, Hay/Tobacco-like",Coumarin
+Sweet/Balsamic,Powdery,Gourmand,"Eggy, Starchy, Powdery",Marshmallow
+Sweet/Balsamic,Powdery,Gourmand,Musky,Muscenone
+Sweet/Balsamic,Powdery,Musky,"Sweet, Floral, [Lumpy]",Musk (Nitro)
+Sweet/Balsamic,Powdery,Rosy,Baby-like,Baby Powder
+Sweet/Balsamic,Resinous/Piney,Woody,Frankincensy,Labdanum
+Sweet/Balsamic,Gourmand,Spicy,"Vanillic, Eggy, Nutmeggy",Eggnog
+Sweet/Balsamic,Gourmand,Nutty,"Walnutty/Hazelnutty, Buttery",Macademia
+Woody,Driftwoody,Floral,"Lipsticky, Violetty, Ricey",Orris (Iris Root)
+Woody,Herbal,,"Hay/Tobacco-like, Tea-like",Tea (Black)
+Woody,Smoldering,,Smoky,Smoked
+Woody,Resinous/Piney,Fruity,"Frankincensy, Citrus",Frankincense
+Woody,Earthy,Green Stemmy,"Plastery/Dusty, Fruity",Turmeric
+Woody,Herbal,Fruity,"Camphoraceous, Spicy, Medicinal",Cardamom
+Woody,Earthy,Citrus,"Gingery, Floral, Fruity",Ginger
+Woody,Spicy,Metallic,"Clovy, Fruity",Bay
+Woody,Gourmand,Leathery,"Saffrony, Spicy",Saffron
+Woody,Spicy,Gourmand,Cinnamic,Cinnamon (Ceylon/Sri Lanka)
+Woody,Spicy,Tropical,"Acidic/Sour, Cinnamic",Cinnamon (Cassia/USA/China)
+Woody,Spicy,Metallic,"Clovy, Rubbery/Olivy",Clove
+Woody,Spicy,Herbal,"Sweaty, Curry-like",Cumin
+Woody,Spicy,Spicy,"Clovy, Metallic",Eugenol
+Woody,Earthy,Green,"Mossy, Wet",OSMO 728
+Woody,Earthy,Anisic,"Plastery/Dusty, Spicy, Peppery",Licorice (Root)
+Woody,Cedarwoody,,"Cedarwoody, [Fibery/Textural]",Cedar
+Woody,Coumarinic,Herbal,"Hay/Tobacco-like, Cedarwoody",Straw
+Woody,Driftwoody,,,"Wood (Soft), Ambroxan"
+Woody,Earthy,Citrus Cologne,"Mossy, Patchouliesque, Floral",Chypriesque (Chypre)
+Woody,Earthy,Wet,"Green Stemmy, Mushroomy",Dirt
+Woody,Earthy,,"Rooty, Plastery/Dusty",Ginseng
+Woody,Earthy,Yeasty/Fermented,"Musty, Mushroomy","Mildew, Mold"
+Woody,Earthy,Marine,"Mushroomy, Mossy",Bark Moss
+Woody,Earthy,,"Patchouliesque, Musty, Camphoraceous",Patchouli
+Woody,Earthy,Nutty,Peanutty,Vetiver
+Woody,Floral,Spicy,"Driftwoody, Fruity",Coriander (Seeds)
+Woody,Gourmand,,Chocolaty,Chocolate
+Woody,Gourmand,,"Maply, Celeric",Fennugreek
+Woody,Floral,Wet,Peppery,Rosewood
+Woody,Sulfury,Green Stemmy,"Overripe, Pyrazinic, Earthy",Sewage
+Woody,Herbal,Coumarinic,"Tea-like, Fruity, Leathery",Yerba Mate (Paraguay)
+Woody,Driftwoody,Lactonic,"Sandalwoody, Muguet",Sandalwood
+Woody,Liquor-like,Cedarwoody,"Fruity, Gourmand",Oak
+Woody,Liquor-like,,"Vanillic, Sugary Brown, Hay/Tobacco-like",Rum
+Woody,Smoldering,,Smoky,"Smoked Fish, Fireplace"
+Woody,Nutty,,Walnutty/Hazelnutty,Hazelnut
+Woody,Nutty,Greasy,Walnutty/Hazelnutty,Macademia
+Woody,Nutty,Roasted,"Greasy, Peanutty",Roasted Peanuts
+Woody,Nutty,Earthy,"Cedarwoody, [Fibery/Textural], Peanutty","Peanuts (Fresh), Peanut (Shells)"
+Woody,Nutty,Cherry/Almondy,Driftwoody,Pistacchio
+Woody,Nutty,Greasy,Sesame-like,Sunflower Seeds
+Woody,Nutty,Roasted,Sesame-like,Sesame
+Woody,Nutty,Greasy,Walnutty/Hazelnutty,Walnut
+Woody,Nutty,Greasy,"Walnutty/Hazelnutty, Sweet",Pecan
+Woody,Oudy,,"Cedarwoody, Fruity",Cypriol
+Woody,Oudy,,"Balsamic, Smoky",Gurjum
+Woody,Oudy,Animalic,,Oud
+Woody,Peachy,Driftwoody,"Apricotty, Peppery, Seediesque",Carrot Seed
+Woody,Resinous/Piney,,Turpentiny,Cypress
+Woody,Resinous/Piney,Green,Turpentiny,Hinoki
+Woody,Coumarinic,Resinous/Piney,,Fir Balsam
+Woody,Resinous/Piney,Citrus,Turpentiny,Gin
+Woody,Resinous/Piney,Fruity,"Turpentiny, Cedarwoody",Juniper Berries
+Woody,Roasted,,Coffee-like,Coffee
+Woody,Rosy,Spicy,"Oudy, Saffrony, Patchouliesque",Mukhalat
+Woody,Smoldering,Metallic,"Pyrazinic, Smoky",Ash
+Woody,Smoldering,Greasy,Smoky,Barbeque
+Woody,Smoldering,Cedarwoody,Tarmacky,"Norlimbanol, Amber Xtreme"
+Woody,Smoldering,Cedarwoody,Smoky,Charcoal (Soot)
+Woody,Smoldering,Lactonic,Smoky,Gaiacwood
+Woody,Spicy,,Rubbery/Olivy,Olive (Black)
+Woody,Smoldering,,"Tarmacky, Fuel-like",Tarmac/Asphalt
+Woody,Driftwoody,Spicy,"Musky, [Fibery/Textural], Seediesque, Kashmiry/Wooly",Ambrette
+Woody,Starchy,,"Papery, Cedarwoody",Cardboard
+Woody,Starchy,Nutty,Walnutty/Hazelnutty,Chestnut (Boiled)
+Woody,Starchy,Nutty,Sesame-like,Chickpea
+Woody,Starchy,Nutty,,Lentil
+Woody,Nutty,,Eggy,Truffle (Black)
+Woody,Wet,Earthy,Musty,Damp
+Woody,Yeasty/Fermented,,"Acidic/Sour, Winey",Vinegar
+Woody,Nutty,Starchy,[Lumpy],Grain
+Woody,Earthy,Wet,"Green, [Heaty/Hot], Hyacinthy",Radish
+Woody,Roasted,Starchy,"Bready, Buttery, Eggy",Toasted
+Woody,Yeasty/Fermented,Starchy,Mushroomy,Yeast
+Woody,Earthy,Herbal,"Patchouliesque, Camphoraceous, Spicy",Incense Sticks
+Woody,Earthy,Herbal,Mossy,Shamama

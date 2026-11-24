@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Browse group (an item of data/browse-groups.json)",
+  "description": "A group of notes for navigation. `navigation` groups hold a note in at most one group. `umbrella` groups are named by a note that stands for a family of notes, and may overlap. Members are worked out from the links between notes and groups.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "key",
+      "name",
+      "kind",
+      "is_published_note",
+      "umbrella_note",
+      "members",
+      "member_count",
+      "basis"
+    ],
+    "properties": {
+      "key": {
+        "type": "string",
+        "pattern": "^browse:[a-z0-9][a-z0-9._-]*$"
+      },
+      "name": {
+        "type": "string"
+      },
+      "kind": {
+        "enum": [
+          "navigation",
+          "umbrella"
+        ]
+      },
+      "is_published_note": {
+        "type": "boolean"
+      },
+      "umbrella_note": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^note:"
+      },
+      "members": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^note:[a-z0-9][a-z0-9._-]*$"
+        }
+      },
+      "member_count": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "basis": {
+        "const": "set"
+      }
+    }
+  }
+}
