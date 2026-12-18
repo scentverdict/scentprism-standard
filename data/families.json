@@ -1,0 +1,146 @@
+[
+  {
+    "key": "family:elemental",
+    "name": "Elemental",
+    "short_label": "Elemental",
+    "summary": "Sulphur, metal and stone: the character of matter rather than of a referent",
+    "definition": "The ninth family, added in v2. The other families are each organised around a REFERENT: flowers, fruit, living and dried plants, food, timber, the body, a lipid. These two are not. Sulphur is the character of a chemical bond and mineral is the character of a rock. Neither is the smell OF anything. That is the only thing they share, and it is enough.\n\nTWICE ON 2026-08-31 a third member was proposed on that same character-of-matter reasoning, and twice the data refused it. waxy_fatty correlated with the two members at -0.015 and -0.016; phenolic at +0.010 and +0.016. Both dropped the family's coherence to near zero and both were moved - wax to its own textural family, phenolic to woody beside smoky, its real partner at +0.241. The lesson is recorded here because the argument is seductive and will be made again: 'it is a character of matter rather than a referent' is a claim about taxonomy, and this family's membership is settled by whether the facets actually co-occur.",
+    "colour": "#26A69A",
+    "facets": [
+      "facet:sulphurous",
+      "facet:mineral"
+    ],
+    "basis": "set"
+  },
+  {
+    "key": "family:floral",
+    "name": "Floral",
+    "short_label": "Floral",
+    "summary": "Flowers, split by weight rather than by species",
+    "definition": "The three facets here are not three kinds of flower so much as three registers. Floral is transparent, White Floral is heavy and indolic, Powdery is dry and cosmetic. A single flower moves between them: rose is floral, rose absolute leans powdery, and jasmine is never anything but white.",
+    "colour": "#F48FB1",
+    "facets": [
+      "facet:floral",
+      "facet:white_floral",
+      "facet:powdery"
+    ],
+    "basis": "set"
+  },
+  {
+    "key": "family:fresh",
+    "name": "Fresh & Citrus",
+    "short_label": "Fresh",
+    "summary": "The volatile top of a fragrance: peel, air, cold and shimmer",
+    "definition": "Four facets that share a direction rather than a material. They all move upward and outward, and they all leave first. Citrus and Aldehydic are things you can smell. Aquatic and Cooling are closer to sensations. Together they are what makes a fragrance read as clean, open and awake.",
+    "colour": "#FDD835",
+    "facets": [
+      "facet:citrus",
+      "facet:aquatic_ozonic",
+      "facet:aldehydic",
+      "facet:cooling_mentholic"
+    ],
+    "basis": "set"
+  },
+  {
+    "key": "family:fruity",
+    "name": "Fruity",
+    "short_label": "Fruity",
+    "summary": "Sugar, juice, and the creaminess of tropical fruit",
+    "definition": "Split in two because orchard fruit and tropical fruit behave differently on skin. Orchard fruit is juicy and sharp, and it fades. Tropical fruit carries lactones, which are creamy and persistent, and which pull toward the gourmand and woody families.",
+    "colour": "#FF7043",
+    "facets": [
+      "facet:fruity",
+      "facet:tropical",
+      "facet:sour"
+    ],
+    "basis": "set"
+  },
+  {
+    "key": "family:green",
+    "name": "Green & Aromatic",
+    "short_label": "Green",
+    "summary": "Living plants and dried ones",
+    "definition": "The split is water. Green is a plant that has just been cut: bitter, wet, sharp. Aromatic is a plant that has dried in the sun: resinous, warm, calm. Almost every classic masculine fragrance is built on the second.",
+    "colour": "#66BB6A",
+    "facets": [
+      "facet:green",
+      "facet:aromatic_herbal"
+    ],
+    "basis": "set"
+  },
+  {
+    "key": "family:musk",
+    "name": "Amber · Musk · Leather",
+    "short_label": "Amber",
+    "summary": "The base: resin, skin, hide and cured leaf",
+    "definition": "Five facets that share a job rather than a smell. They are the slowest-moving materials in perfumery. They are what remains after twelve hours. They are the part of a fragrance that reads as belonging to a body rather than to a bottle.",
+    "colour": "#78909C",
+    "facets": [
+      "facet:amber_resinous",
+      "facet:clean_musk",
+      "facet:animalic",
+      "facet:leather",
+      "facet:tobacco_hay"
+    ],
+    "basis": "set"
+  },
+  {
+    "key": "family:spicy",
+    "name": "Spicy",
+    "short_label": "Spicy",
+    "summary": "Heat, split by whether it lifts or settles",
+    "definition": "Two facets, and the difference is entirely about where they sit. Fresh Spice is volatile, sparkling, and gone within the hour. Warm Spice is dense, eugenol-driven, and still there at the end of the day.",
+    "colour": "#FFB74D",
+    "facets": [
+      "facet:fresh_spice",
+      "facet:warm_spice"
+    ],
+    "basis": "set"
+  },
+  {
+    "key": "family:sweet",
+    "name": "Sweet & Gourmand",
+    "short_label": "Sweet",
+    "summary": "Everything edible, from vanilla to roasted coffee",
+    "definition": "The youngest family in perfumery, since gourmand as a category barely predates 1992. Six facets run from the soft centre of vanilla out to the bitterness of cocoa, the kernel-dryness of almond, the ferment of rum, the waxy animal edge of honey, and the milky, creamy weight of dairy.",
+    "colour": "#CE93D8",
+    "facets": [
+      "facet:sweet_vanillic",
+      "facet:coffee_cacao",
+      "facet:nutty",
+      "facet:boozy",
+      "facet:honeyed",
+      "facet:lactonic"
+    ],
+    "basis": "set"
+  },
+  {
+    "key": "family:textural",
+    "name": "Waxy & Fatty",
+    "short_label": "Waxy",
+    "summary": "Wax, tallow and lipid: texture made smellable",
+    "definition": "The tenth family, added 2026-08-31, and the only one with a single member - deliberately. When waxy_fatty entered the standard it was placed in elemental on the argument that a lipid is a kind of matter, as a bond and a rock are. Measured against all 1,747 published notes the placement failed: waxy_fatty correlates with sulphurous at -0.015 and with mineral at -0.016 - a waxy note is very slightly LESS likely to smell of sulphur or stone. The three are inherently different, and a family that groups them coheres on nothing.\n\nThe 2026-08-17 facet research said of waxy/fatty that no family fits: 'textural rather than olfactive-directional; the families are organised by direction and role.' That is still true, and this family is the honest conclusion of it rather than a workaround: texture that cuts across food, body, flower and industrial notes alike gets its own axis instead of borrowing someone else's. If the standard ever admits a second textural facet, it lands here.",
+    "colour": "#C0A062",
+    "facets": [
+      "facet:waxy_fatty"
+    ],
+    "basis": "set"
+  },
+  {
+    "key": "family:woody",
+    "name": "Woody & Earthy",
+    "short_label": "Woody",
+    "summary": "Timber, root, soil, moss, smoke and tar",
+    "definition": "The structural family: what a fragrance is built on rather than what it announces itself as. Modern perfumery leans on these harder than on any other group, because the synthetic woody ambers are cheap, powerful and extraordinarily long-lasting.\n\nphenolic joined on 2026-08-31 and was placed here by measurement, not by argument. It was first put in elemental on the reasoning that a compound class is a character of matter like a bond or a rock. Measured across all 1,746 published notes that reasoning failed the same way the identical argument for waxy_fatty had failed hours earlier: phenolic correlates with sulphurous at +0.010 and mineral at +0.016, and dragged elemental's coherence from +0.125 to +0.050. Its real partner is smoky at +0.241, more than double any other facet in the vocabulary, with leather second at +0.181. Tar, creosote, cade and peat are structural base materials, which is what this family is for.",
+    "colour": "#8D6E63",
+    "facets": [
+      "facet:dry_woody",
+      "facet:creamy_woody",
+      "facet:earthy",
+      "facet:mossy_chypre",
+      "facet:smoky",
+      "facet:phenolic"
+    ],
+    "basis": "set"
+  }
+]

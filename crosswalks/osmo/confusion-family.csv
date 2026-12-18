@@ -1,0 +1,11 @@
+our_family,our_family_name,n,Animalic,Citrus,Floral,Fruity,Green,Herbal,Industrial,Mineral,Soulful,Sweet/Balsamic,Woody
+family:elemental,Elemental,14,3,0,1,2,1,0,2,3,0,0,2
+family:floral,Floral,26,0,2,18,1,0,0,0,0,1,1,3
+family:fresh,Fresh & Citrus,28,0,8,2,1,1,8,0,7,0,1,0
+family:fruity,Fruity,42,1,0,3,36,0,0,0,1,0,1,0
+family:green,Green & Aromatic,48,0,1,5,6,15,14,0,0,0,0,7
+family:musk,Amber · Musk · Leather,28,6,0,0,0,0,3,0,0,3,9,7
+family:spicy,Spicy,10,0,0,1,0,1,2,0,0,0,0,6
+family:sweet,Sweet & Gourmand,58,0,1,4,7,0,3,3,3,6,19,12
+family:textural,Waxy & Fatty,2,0,0,0,0,0,0,1,0,1,0,0
+family:woody,Woody & Earthy,22,2,0,0,1,0,1,0,0,0,0,18

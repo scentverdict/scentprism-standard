@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Facet (an item of data/facets.json)",
+  "description": "One of the 34 smell axes, in a fixed order given by `index`. The order never changes.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "key",
+      "index",
+      "name",
+      "family",
+      "basis"
+    ],
+    "properties": {
+      "key": {
+        "type": "string",
+        "pattern": "^facet:[a-z0-9][a-z0-9._-]*$"
+      },
+      "index": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 33
+      },
+      "name": {
+        "type": "string"
+      },
+      "family": {
+        "type": "string",
+        "pattern": "^family:[a-z0-9][a-z0-9._-]*$"
+      },
+      "summary": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "definition": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "boundary": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "colour": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+      },
+      "basis": {
+        "const": "set"
+      }
+    }
+  }
+}

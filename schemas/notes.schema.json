@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Note (one line of data/notes.jsonl)",
+  "description": "A note of the lexicon: a smell as people name it, with the aliases that point to it. Notes and aliases retain their basis. A guessed record names the model and evidence tier.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "key",
+    "slug",
+    "name",
+    "aliases",
+    "basis"
+  ],
+  "properties": {
+    "key": {
+      "type": "string",
+      "pattern": "^note:[a-z0-9][a-z0-9._-]*$"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "referent_type": {
+      "enum": [
+        "botanical",
+        "prepared",
+        "molecule",
+        "abstract",
+        "animal",
+        "mineral",
+        null
+      ]
+    },
+    "colour": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text",
+          "basis",
+          "method"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basis": {
+            "enum": [
+              "set",
+              "decided",
+              "guessed"
+            ]
+          },
+          "method": {
+            "enum": [
+              "manual",
+              "ai"
+            ]
+          },
+          "model": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "model_version": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tier": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "basis": {
+      "enum": [
+        "set",
+        "guessed"
+      ]
+    },
+    "model": {
+      "type": "string"
+    },
+    "model_version": {
+      "type": "string"
+    },
+    "tier": {
+      "type": "string"
+    }
+  }
+}
