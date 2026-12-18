@@ -25,9 +25,9 @@ Run `python code/osmo_crosswalk.py .` at the top of the repository to make every
 
 | Method | What it means | Rows |
 |---|---|---|
-| `exact_name` | The Osmo word is the name of one of our notes | 220 |
-| `alias` | The Osmo word is an alias of one of our notes | 44 |
-| `stem_name` | The word matches once an adjective ending is taken off (Bergamotty to bergamot) | 73 |
+| `exact_name` | The Osmo word is the name of one of our notes | 225 |
+| `alias` | The Osmo word is an alias of one of our notes | 57 |
+| `stem_name` | The word matches once an adjective ending is taken off (Bergamotty to bergamot) | 68 |
 | `fitted` | Where most of the notes Osmo files under a term fall in our scheme | 56 |
 | `manual`, `model` | Matched by hand or by a model | 0: none in this release |
 
@@ -42,9 +42,9 @@ Osmo states that any subfamily can be combined with any grand family, and that t
 | | Earlier run, Osmo v1.1 (28 facets, 8 families) | v1.1 examples, today's Standard | v1.2 examples, today's Standard |
 |---|---|---|---|
 | Distinct example terms | 395 | 395 | 390 |
-| Terms that match a note | 231 | 268 | 267 |
-| Our family against Osmo grand family | 56% (126 of 224) | 48% (128 of 268) | 48% (128 of 267) |
-| Our facet against Osmo subfamily (four or more notes) | 60% (110 of 182) | 52% (115 of 221) | 52% (115 of 223) |
+| Terms that match a note | 231 | 279 | 278 |
+| Our family against Osmo grand family | 56% (126 of 224) | 48% (133 of 279) | 48% (133 of 278) |
+| Our facet against Osmo subfamily (four or more notes) | 60% (110 of 182) | 53% (126 of 238) | 52% (126 of 240) |
 
 The first figure counts, for each of our families, the notes that fall in the most common Osmo grand family, and divides by all notes. The second does the same for each Osmo subfamily with four or more notes. The earlier run used the same grouping on v1.1 with our older scheme. The middle column runs the same method on the v1.1 examples with today's Standard, so a change of scheme can be told apart from a change in Osmo's examples. The samples are small, and most Osmo subfamilies have fewer than six matched notes, so only the totals are solid.
 
@@ -52,18 +52,18 @@ The first figure counts, for each of our families, the notes that fall in the mo
 
 The full matrix is [`crosswalks/osmo/confusion-family.csv`](../crosswalks/osmo/confusion-family.csv). In words, for each of our families, where its notes fall in Osmo's grand families:
 
-- Elemental (13 notes): the most common Osmo grand family is Mineral, with 3 of 13.
-- Floral (24 notes): the most common Osmo grand family is Floral, with 17 of 24.
+- Elemental (14 notes): the most common Osmo grand family is Animalic, with 3 of 14.
+- Floral (26 notes): the most common Osmo grand family is Floral, with 18 of 26.
 - Fresh & Citrus (28 notes): the most common Osmo grand family is Citrus, with 8 of 28.
-- Fruity (42 notes): the most common Osmo grand family is Fruity, with 35 of 42.
-- Green & Aromatic (47 notes): the most common Osmo grand family is Green, with 15 of 47.
+- Fruity (42 notes): the most common Osmo grand family is Fruity, with 36 of 42.
+- Green & Aromatic (48 notes): the most common Osmo grand family is Green, with 15 of 48.
 - Amber · Musk · Leather (28 notes): the most common Osmo grand family is Sweet/Balsamic, with 9 of 28.
 - Spicy (10 notes): the most common Osmo grand family is Woody, with 6 of 10.
-- Sweet & Gourmand (54 notes): the most common Osmo grand family is Sweet/Balsamic, with 19 of 54.
+- Sweet & Gourmand (58 notes): the most common Osmo grand family is Sweet/Balsamic, with 19 of 58.
 - Waxy & Fatty (2 notes): the most common Osmo grand family is Industrial, with 1 of 2.
-- Woody & Earthy (19 notes): the most common Osmo grand family is Woody, with 15 of 19.
+- Woody & Earthy (22 notes): the most common Osmo grand family is Woody, with 18 of 22.
 
-Our families that agree most with Osmo's grand families, among those with ten or more notes: Fruity (83%), Woody & Earthy (79%). Those that agree least: Fresh & Citrus (29%), Elemental (23%). Osmo has no Fresh and no Amber or Musk family of its own, and has families (Soulful, Mineral, Industrial) that our scheme has no direct match for, so a spread of this kind is expected.
+Our families that agree most with Osmo's grand families, among those with ten or more notes: Fruity (86%), Woody & Earthy (82%). Those that agree least: Fresh & Citrus (29%), Elemental (21%). Osmo has no Fresh and no Amber or Musk family of its own, and has families (Soulful, Mineral, Industrial) that our scheme has no direct match for, so a spread of this kind is expected.
 
 ## Why it is a separate ODbL file
 

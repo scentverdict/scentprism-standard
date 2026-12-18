@@ -13,7 +13,7 @@ Barny/Fecal,facet:amber_resinous,Amber,1
 Barny/Fecal,facet:animalic,Animalic,1
 Berries,facet:fruity,Fruity,10
 Cedarwoody,facet:dry_woody,Dry Wood,1
-Chemical/Solventy,facet:sweet_vanillic,Vanilla,1
+Chemical/Solventy,facet:sweet_vanillic,Vanilla,2
 Chemical/Solventy,facet:boozy,Boozy,1
 Chemical/Solventy,facet:amber_resinous,Amber,1
 Chemical/Solventy,facet:sulphurous,Sulphurous,1
@@ -31,18 +31,19 @@ Driftwoody,facet:dry_woody,Dry Wood,1
 Driftwoody,facet:creamy_woody,Creamy Wood,1
 Driftwoody,facet:amber_resinous,Amber,1
 Driftwoody,facet:clean_musk,Musk,1
+Earthy,facet:green,Green,1
 Earthy,facet:fresh_spice,Fresh Spice,1
 Earthy,facet:dry_woody,Dry Wood,1
-Earthy,facet:earthy,Earthy,3
+Earthy,facet:earthy,Earthy,4
 Floral,facet:floral,Floral,1
 Floral,facet:fruity,Fruity,1
 Floral,facet:aromatic_herbal,Aromatic,2
 Fruity,facet:fruity,Fruity,1
-Fruity,facet:green,Green,1
+Fruity,facet:green,Green,2
 Fruity,facet:sweet_vanillic,Vanilla,1
 Gourmand,facet:fruity,Fruity,2
 Gourmand,facet:green,Green,1
-Gourmand,facet:sweet_vanillic,Vanilla,6
+Gourmand,facet:sweet_vanillic,Vanilla,7
 Gourmand,facet:coffee_cacao,Coffee & Cacao,3
 Gourmand,facet:nutty,Nutty,2
 Gourmand,facet:tobacco_hay,Tobacco & Hay,1
@@ -68,7 +69,7 @@ Industrial,facet:white_floral,White Floral,1
 Industrial,facet:aromatic_herbal,Aromatic,1
 Industrial,facet:dry_woody,Dry Wood,1
 Lactonic,facet:tropical,Tropical,2
-Lactonic,facet:lactonic,Lactonic,3
+Lactonic,facet:lactonic,Lactonic,2
 Lavendery,facet:aromatic_herbal,Aromatic,2
 Lavendery,facet:tobacco_hay,Tobacco & Hay,1
 Leathery,facet:amber_resinous,Amber,1
@@ -88,13 +89,12 @@ Mineral,facet:sulphurous,Sulphurous,1
 Minty,facet:cooling_mentholic,Cooling,2
 Minty,facet:aromatic_herbal,Aromatic,1
 Muguet,facet:floral,Floral,1
-Muguet,facet:green,Green,1
 Musky,facet:clean_musk,Musk,1
-Nutty,facet:nutty,Nutty,5
+Nutty,facet:nutty,Nutty,7
 Nutty,facet:earthy,Earthy,1
 Nutty,facet:tobacco_hay,Tobacco & Hay,1
 Orange/Mandarin,facet:citrus,Citrus,2
-Oudy,facet:dry_woody,Dry Wood,2
+Oudy,facet:dry_woody,Dry Wood,3
 Peachy,facet:powdery,Powdery,1
 Peachy,facet:fruity,Fruity,4
 Peachy,facet:lactonic,Lactonic,1
@@ -112,7 +112,7 @@ Roasted,facet:coffee_cacao,Coffee & Cacao,1
 Roasted,facet:animalic,Animalic,1
 Rosy,facet:citrus,Citrus,1
 Rosy,facet:aquatic_ozonic,Aquatic,1
-Rosy,facet:floral,Floral,4
+Rosy,facet:floral,Floral,5
 Rosy,facet:powdery,Powdery,1
 Rosy,facet:tropical,Tropical,1
 Rosy,facet:green,Green,2
@@ -120,6 +120,7 @@ Rosy,facet:nutty,Nutty,1
 Rosy,facet:honeyed,Honey,1
 Rosy,facet:warm_spice,Warm Spice,1
 Smoldering,facet:dry_woody,Dry Wood,1
+Smoldering,facet:creamy_woody,Creamy Wood,1
 Smoldering,facet:smoky,Smoky,2
 Smoldering,facet:amber_resinous,Amber,1
 Smoldering,facet:mineral,Mineral,1
@@ -128,6 +129,7 @@ Spicy,facet:floral,Floral,1
 Spicy,facet:green,Green,1
 Spicy,facet:aromatic_herbal,Aromatic,2
 Spicy,facet:warm_spice,Warm Spice,6
+Starchy,facet:powdery,Powdery,1
 Starchy,facet:fruity,Fruity,1
 Starchy,facet:tropical,Tropical,1
 Starchy,facet:green,Green,1
@@ -137,14 +139,14 @@ Starchy,facet:tobacco_hay,Tobacco & Hay,1
 Starchy,facet:sulphurous,Sulphurous,2
 Starchy,facet:lactonic,Lactonic,1
 Sulfury,facet:aromatic_herbal,Aromatic,1
-Sulfury,facet:sulphurous,Sulphurous,2
+Sulfury,facet:sulphurous,Sulphurous,3
 Tropical,facet:fruity,Fruity,4
 Tropical,facet:tropical,Tropical,3
 Tropical,facet:sulphurous,Sulphurous,1
-Violetty/Orris,facet:fruity,Fruity,1
+Violetty/Orris,facet:sweet_vanillic,Vanilla,1
 Wet,facet:citrus,Citrus,1
 Wet,facet:aquatic_ozonic,Aquatic,3
-Wet,facet:fruity,Fruity,3
+Wet,facet:fruity,Fruity,4
 Wet,facet:green,Green,3
 White Floral,facet:floral,Floral,1
 White Floral,facet:white_floral,White Floral,5

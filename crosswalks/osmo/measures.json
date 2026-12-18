@@ -9,7 +9,7 @@
   "our_model": {
     "families": 10,
     "facets": 34,
-    "notes": 1858
+    "notes": 1902
   },
   "published_august_2026": {
     "taxonomy": "Osmo v1.1 (11 grand families, 64 subfamilies)",
@@ -32,48 +32,48 @@
     "v1.2": {
       "example_rows": 395,
       "distinct_terms": 390,
-      "terms_resolved": 267,
-      "terms_unresolved": 123,
+      "terms_resolved": 278,
+      "terms_unresolved": 112,
       "resolved_by": {
-        "alias": 43,
-        "exact_name": 218,
-        "stem_name": 6
+        "alias": 50,
+        "exact_name": 223,
+        "stem_name": 5
       },
-      "notes_used": 267,
+      "notes_used": 278,
       "family_against_grand_family": {
-        "agree": 128,
-        "of": 267,
-        "share": 0.4794,
+        "agree": 133,
+        "of": 278,
+        "share": 0.4784,
         "groups": 10
       },
       "facet_against_subfamily": {
-        "agree": 115,
-        "of": 223,
-        "share": 0.5157,
-        "groups": 30
+        "agree": 126,
+        "of": 240,
+        "share": 0.525,
+        "groups": 32
       },
       "grand_family_against_family": {
-        "agree": 143,
-        "of": 267,
-        "share": 0.5356,
+        "agree": 150,
+        "of": 278,
+        "share": 0.5396,
         "groups": 11
       },
       "subfamily_against_facet": {
-        "agree": 96,
-        "of": 250,
-        "share": 0.384,
+        "agree": 101,
+        "of": 260,
+        "share": 0.3885,
         "groups": 23
       },
       "per_our_family": {
         "family:elemental": {
-          "n": 13,
-          "modal": "Mineral",
+          "n": 14,
+          "modal": "Animalic",
           "agree": 3
         },
         "family:floral": {
-          "n": 24,
+          "n": 26,
           "modal": "Floral",
-          "agree": 17
+          "agree": 18
         },
         "family:fresh": {
           "n": 28,
@@ -83,10 +83,10 @@
         "family:fruity": {
           "n": 42,
           "modal": "Fruity",
-          "agree": 35
+          "agree": 36
         },
         "family:green": {
-          "n": 47,
+          "n": 48,
           "modal": "Green",
           "agree": 15
         },
@@ -101,7 +101,7 @@
           "agree": 6
         },
         "family:sweet": {
-          "n": 54,
+          "n": 58,
           "modal": "Sweet/Balsamic",
           "agree": 19
         },
@@ -111,9 +111,9 @@
           "agree": 1
         },
         "family:woody": {
-          "n": 19,
+          "n": 22,
           "modal": "Woody",
-          "agree": 15
+          "agree": 18
         }
       },
       "per_osmo_subfamily": {
@@ -153,9 +153,9 @@
           "agree": 1
         },
         "Chemical/Solventy": {
-          "n": 5,
-          "modal_facet": "facet:amber_resinous",
-          "agree": 1
+          "n": 6,
+          "modal_facet": "facet:sweet_vanillic",
+          "agree": 2
         },
         "Cherry/Almondy": {
           "n": 2,
@@ -178,9 +178,9 @@
           "agree": 1
         },
         "Earthy": {
-          "n": 5,
+          "n": 7,
           "modal_facet": "facet:earthy",
-          "agree": 3
+          "agree": 4
         },
         "Floral": {
           "n": 4,
@@ -188,14 +188,14 @@
           "agree": 2
         },
         "Fruity": {
-          "n": 3,
-          "modal_facet": "facet:fruity",
-          "agree": 1
+          "n": 4,
+          "modal_facet": "facet:green",
+          "agree": 2
         },
         "Gourmand": {
-          "n": 18,
+          "n": 19,
           "modal_facet": "facet:sweet_vanillic",
-          "agree": 6
+          "agree": 7
         },
         "Grapefruity": {
           "n": 1,
@@ -233,9 +233,9 @@
           "agree": 3
         },
         "Lactonic": {
-          "n": 5,
+          "n": 4,
           "modal_facet": "facet:lactonic",
-          "agree": 3
+          "agree": 2
         },
         "Lavendery": {
           "n": 3,
@@ -278,7 +278,7 @@
           "agree": 2
         },
         "Muguet": {
-          "n": 2,
+          "n": 1,
           "modal_facet": "facet:floral",
           "agree": 1
         },
@@ -288,9 +288,9 @@
           "agree": 1
         },
         "Nutty": {
-          "n": 7,
+          "n": 9,
           "modal_facet": "facet:nutty",
-          "agree": 5
+          "agree": 7
         },
         "Orange/Mandarin": {
           "n": 2,
@@ -298,9 +298,9 @@
           "agree": 2
         },
         "Oudy": {
-          "n": 2,
+          "n": 3,
           "modal_facet": "facet:dry_woody",
-          "agree": 2
+          "agree": 3
         },
         "Peachy": {
           "n": 6,
@@ -323,12 +323,12 @@
           "agree": 1
         },
         "Rosy": {
-          "n": 13,
+          "n": 14,
           "modal_facet": "facet:floral",
-          "agree": 4
+          "agree": 5
         },
         "Smoldering": {
-          "n": 6,
+          "n": 7,
           "modal_facet": "facet:smoky",
           "agree": 2
         },
@@ -338,14 +338,14 @@
           "agree": 6
         },
         "Starchy": {
-          "n": 14,
+          "n": 15,
           "modal_facet": "facet:nutty",
           "agree": 6
         },
         "Sulfury": {
-          "n": 3,
+          "n": 4,
           "modal_facet": "facet:sulphurous",
-          "agree": 2
+          "agree": 3
         },
         "Tropical": {
           "n": 8,
@@ -354,13 +354,13 @@
         },
         "Violetty/Orris": {
           "n": 1,
-          "modal_facet": "facet:fruity",
+          "modal_facet": "facet:sweet_vanillic",
           "agree": 1
         },
         "Wet": {
-          "n": 10,
-          "modal_facet": "facet:aquatic_ozonic",
-          "agree": 3
+          "n": 11,
+          "modal_facet": "facet:fruity",
+          "agree": 4
         },
         "White Floral": {
           "n": 8,
@@ -382,48 +382,48 @@
     "v1.1_examples_on_current_standard": {
       "example_rows": 399,
       "distinct_terms": 395,
-      "terms_resolved": 268,
-      "terms_unresolved": 127,
+      "terms_resolved": 279,
+      "terms_unresolved": 116,
       "resolved_by": {
-        "alias": 43,
-        "exact_name": 219,
-        "stem_name": 6
+        "alias": 50,
+        "exact_name": 224,
+        "stem_name": 5
       },
-      "notes_used": 268,
+      "notes_used": 279,
       "family_against_grand_family": {
-        "agree": 128,
-        "of": 268,
-        "share": 0.4776,
+        "agree": 133,
+        "of": 279,
+        "share": 0.4767,
         "groups": 10
       },
       "facet_against_subfamily": {
-        "agree": 115,
-        "of": 221,
-        "share": 0.5204,
-        "groups": 30
+        "agree": 126,
+        "of": 238,
+        "share": 0.5294,
+        "groups": 32
       },
       "grand_family_against_family": {
-        "agree": 144,
-        "of": 268,
-        "share": 0.5373,
+        "agree": 151,
+        "of": 279,
+        "share": 0.5412,
         "groups": 12
       },
       "subfamily_against_facet": {
-        "agree": 96,
-        "of": 250,
-        "share": 0.384,
+        "agree": 101,
+        "of": 260,
+        "share": 0.3885,
         "groups": 23
       },
       "per_our_family": {
         "family:elemental": {
-          "n": 13,
-          "modal": "Mineral",
+          "n": 14,
+          "modal": "Animalic",
           "agree": 3
         },
         "family:floral": {
-          "n": 24,
+          "n": 26,
           "modal": "Floral",
-          "agree": 17
+          "agree": 18
         },
         "family:fresh": {
           "n": 29,
@@ -433,10 +433,10 @@
         "family:fruity": {
           "n": 42,
           "modal": "Fruity",
-          "agree": 35
+          "agree": 36
         },
         "family:green": {
-          "n": 47,
+          "n": 48,
           "modal": "Green",
           "agree": 15
         },
@@ -451,7 +451,7 @@
           "agree": 6
         },
         "family:sweet": {
-          "n": 54,
+          "n": 58,
           "modal": "Sweet/Balsamic",
           "agree": 19
         },
@@ -461,9 +461,9 @@
           "agree": 1
         },
         "family:woody": {
-          "n": 19,
+          "n": 22,
           "modal": "Woody",
-          "agree": 15
+          "agree": 18
         }
       },
       "per_osmo_subfamily": {
@@ -503,9 +503,9 @@
           "agree": 1
         },
         "Chemical/Solventy": {
-          "n": 5,
-          "modal_facet": "facet:amber_resinous",
-          "agree": 1
+          "n": 6,
+          "modal_facet": "facet:sweet_vanillic",
+          "agree": 2
         },
         "Cherry/Almondy": {
           "n": 2,
@@ -528,9 +528,9 @@
           "agree": 1
         },
         "Earthy": {
-          "n": 5,
+          "n": 7,
           "modal_facet": "facet:earthy",
-          "agree": 3
+          "agree": 4
         },
         "Floral": {
           "n": 4,
@@ -538,14 +538,14 @@
           "agree": 2
         },
         "Fruity": {
-          "n": 3,
-          "modal_facet": "facet:fruity",
-          "agree": 1
+          "n": 4,
+          "modal_facet": "facet:green",
+          "agree": 2
         },
         "Gourmand": {
-          "n": 16,
+          "n": 17,
           "modal_facet": "facet:sweet_vanillic",
-          "agree": 6
+          "agree": 7
         },
         "Grapefruity": {
           "n": 1,
@@ -583,9 +583,9 @@
           "agree": 3
         },
         "Lactonic": {
-          "n": 5,
+          "n": 4,
           "modal_facet": "facet:lactonic",
-          "agree": 3
+          "agree": 2
         },
         "Lavendery": {
           "n": 3,
@@ -628,7 +628,7 @@
           "agree": 2
         },
         "Muguet": {
-          "n": 2,
+          "n": 1,
           "modal_facet": "facet:floral",
           "agree": 1
         },
@@ -638,9 +638,9 @@
           "agree": 1
         },
         "Nutty": {
-          "n": 7,
+          "n": 9,
           "modal_facet": "facet:nutty",
-          "agree": 5
+          "agree": 7
         },
         "Orange/Mandarin": {
           "n": 2,
@@ -648,9 +648,9 @@
           "agree": 2
         },
         "Oudy": {
-          "n": 2,
+          "n": 3,
           "modal_facet": "facet:dry_woody",
-          "agree": 2
+          "agree": 3
         },
         "Peachy": {
           "n": 6,
@@ -673,12 +673,12 @@
           "agree": 1
         },
         "Rosy": {
-          "n": 13,
+          "n": 14,
           "modal_facet": "facet:floral",
-          "agree": 4
+          "agree": 5
         },
         "Smoldering": {
-          "n": 6,
+          "n": 7,
           "modal_facet": "facet:smoky",
           "agree": 2
         },
@@ -688,14 +688,14 @@
           "agree": 6
         },
         "Starchy": {
-          "n": 14,
+          "n": 15,
           "modal_facet": "facet:nutty",
           "agree": 6
         },
         "Sulfury": {
-          "n": 3,
+          "n": 4,
           "modal_facet": "facet:sulphurous",
-          "agree": 2
+          "agree": 3
         },
         "Sweet": {
           "n": 2,
@@ -709,13 +709,13 @@
         },
         "Violetty/Orris": {
           "n": 1,
-          "modal_facet": "facet:fruity",
+          "modal_facet": "facet:sweet_vanillic",
           "agree": 1
         },
         "Wet": {
-          "n": 10,
-          "modal_facet": "facet:aquatic_ozonic",
-          "agree": 3
+          "n": 11,
+          "modal_facet": "facet:fruity",
+          "agree": 4
         },
         "White Floral": {
           "n": 8,
@@ -756,17 +756,17 @@
     "Soulful Others",
     "Woody Others"
   ],
-  "osmo_subfamilies_with_four_or_more_notes": 30,
+  "osmo_subfamilies_with_four_or_more_notes": 32,
   "mapping_rows": {
-    "descriptor": 70,
-    "example_term": 267,
+    "descriptor": 72,
+    "example_term": 278,
     "grand_family": 11,
     "subfamily": 45
   },
   "mapping_rows_by_how_made": {
-    "alias": 44,
-    "exact_name": 220,
+    "alias": 57,
+    "exact_name": 225,
     "fitted": 56,
-    "stem_name": 73
+    "stem_name": 68
   }
 }

@@ -1,6 +1,6 @@
 # Changelog and versions
 
-A release is named by its version and its date. This is release 0.1.0, 2026-12-01. The [CHANGELOG](../CHANGELOG.md) lists what each release holds.
+A release is named by its version and its date. This is release 1.0.0, 2026-12-18. The [CHANGELOG](../CHANGELOG.md) lists what each release holds.
 
 ```mermaid
 flowchart TD

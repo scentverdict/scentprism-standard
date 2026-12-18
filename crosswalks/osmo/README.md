@@ -54,15 +54,15 @@ A class with no labelled example in our notes has no row. `measures.json` lists 
 | | Earlier run, Osmo v1.1 (28 facets, 8 families) | Osmo v1.1 examples, today's Standard (399 rows) | Osmo v1.2 examples, today's Standard (395 rows) |
 |---|---|---|---|
 | Distinct example terms | 395 | 395 | 390 |
-| Terms that resolve to a note | 231 | 268 | 267 |
-| Notes used in the measure | 224 | 268 | 267 |
-| Our family against Osmo grand family | 56% (126 of 224) | 48% (128 of 268) | 48% (128 of 267) |
-| Our facet against Osmo mandatory subfamily (subfamilies with four or more notes) | 60% (110 of 182) | 52% (115 of 221) | 52% (115 of 223) |
-| Osmo grand family against our family (the other direction) | not published | 54% (144 of 268) | 54% (143 of 267) |
-| Osmo subfamily against our facet (the other direction) | not published | 38% (96 of 250) | 38% (96 of 250) |
+| Terms that resolve to a note | 231 | 279 | 278 |
+| Notes used in the measure | 224 | 279 | 278 |
+| Our family against Osmo grand family | 56% (126 of 224) | 48% (133 of 279) | 48% (133 of 278) |
+| Our facet against Osmo mandatory subfamily (subfamilies with four or more notes) | 60% (110 of 182) | 53% (126 of 238) | 52% (126 of 240) |
+| Osmo grand family against our family (the other direction) | not published | 54% (151 of 279) | 54% (150 of 278) |
+| Osmo subfamily against our facet (the other direction) | not published | 39% (101 of 260) | 39% (101 of 260) |
 
 How to read it: the first figure counts, for each of our families, the notes that fall in the most common Osmo grand family, and divides by all notes. The second does the same for each Osmo subfamily with four or more notes and our facets. Both are the earlier run's groupings. The middle column is the same method on the August examples with today's Standard (34 facets, 10 families, the current note names and aliases), so that the change from the earlier figures can be split into a change of Standard and a change of Osmo's examples. The first column is the figure that earlier run published, on our older scheme.
 
-On today's Standard, the v1.2 figures differ from the v1.1 figures by 0 points (family) and 0 points (facet). So the change since the earlier run is not explained by Osmo's update from v1.1 to v1.2. It follows our own side: 34 facets and 10 families instead of 28 and 8, and a larger lexicon with aliases to match against (267 terms resolve now, against 231 in the earlier run).
+On today's Standard, the v1.2 figures differ from the v1.1 figures by 0 points (family) and 0 points (facet). So the change since the earlier run is not explained by Osmo's update from v1.1 to v1.2. It follows our own side: 34 facets and 10 families instead of 28 and 8, and a larger lexicon with aliases to match against (278 terms resolve now, against 231 in the earlier run).
 
 These are small samples. Most Osmo subfamilies have fewer than six matched notes, so per-class figures are indicative and only the aggregates are solid. Taking each note's single strongest facet discards the fact that a note loads on several, so these figures are a floor for membership-based agreement; no membership-based score is claimed here.

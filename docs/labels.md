@@ -1,6 +1,6 @@
 # Labels and tiers
 
-Every row in the data says how we know it. This page explains each label with a row from the data. Where a label is not used in this release, the table says so.
+Notes, aliases, families, facets, browse groups and facet vectors say how we know them through `basis`. This page explains each label with a row from the data. Where a label is not used in this release, the table says so. Translation rows instead use `status`: all are `draft` in v1.0.0, with no accuracy claim. See [translations](translations.md).
 
 ```mermaid
 flowchart TD
@@ -18,7 +18,7 @@ flowchart TD
 | `set` | Written by a person or by our editing passes | The note `note:rose` has the name "Rose" with `basis: set` |
 | `decided` | A person reviewed it and ruled that a word means a note | The alias "Absinthe" of a note, `basis: decided`, method `manual` |
 | `derived` | Worked out from other facts by a fixed method | No stored row in this release carries it. The member list of the group `browse:allspice` (1 note(s)) is worked out from links |
-| `guessed` | A model's estimate. Never a fact | The alias "Egyptian Acacia", made by ScentVerdict pipeline, model unrecorded, tier `language_model_alone`; and every facet vector, for example `note:rose` by Claude Opus (version unrecorded), tier `language_model_alone` |
+| `guessed` | A model's estimate. Never a fact | The alias "Absinthe Accord", made by Flash-Next, Haiku, Sonnet, tier `language_model_alone`; and every facet vector, for example `note:rose` by Claude Opus (version unrecorded), tier `language_model_alone` |
 
 A guess is never shown as a fact. It always names its model and its tier.
 
@@ -48,8 +48,17 @@ More evidence is to the left. A tier describes the evidence, not how accurate th
 
 | Model | Version | Rows |
 |---|---|---|
-| Claude Opus | version unrecorded | 1,422 |
-| ScentVerdict pipeline, model unrecorded | unrecorded | 2,085 |
+| Claude Opus | version unrecorded | 1,419 |
+| Claude Sonnet | 5.5 | 35 |
+| Fable | claude-fable | 43 |
+| Fable, Sonnet | claude-fable, claude-sonnet-5-5 | 9 |
+| Fable, Sonnet, Haiku, Flash-Next | claude-fable, claude-sonnet-5-5, claude-haiku-5-5, Qwen3.8-Flash-Next-Gufo | 40 |
+| Flash-Next, Haiku, Sonnet | Flash-Next-Gufo, claude-haiku-5-5, claude-sonnet-5-5 | 1,138 |
+| Flash-Next, Luna, Sonnet | Flash-Next-Gufo, luna-medium, claude-sonnet-5-5 | 13 |
+| Haiku, Sonnet | claude-haiku-5-5, claude-sonnet-5-5 | 7 |
+| Luna, Flash-Next, Sonnet | luna-medium, Flash-Next-Gufo, claude-sonnet-5-5 | 900 |
+| ScentVerdict pipeline, model unrecorded | unrecorded | 1,846 |
+| Sonnet, Fable | claude-sonnet-5-5, Fable | 160 |
 | unrecorded language model | unrecorded | 436 |
 
 A model recorded as "unrecorded" is one whose name we do not know, and we do not claim more.

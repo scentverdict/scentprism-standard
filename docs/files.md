@@ -1,6 +1,6 @@
 # Files
 
-Every file in release 0.1.0, and the schema that describes it. The five data files are described by [JSON Schema](https://json-schema.org/) (draft 2020-12).
+Every file in release 1.0.0, and the schema that describes it. The six data files are described by [JSON Schema](https://json-schema.org/) (draft 2020-12).
 
 ```mermaid
 flowchart TD
@@ -43,16 +43,19 @@ flowchart TD
 | [`data/families.json`](../data/families.json) | The families, each with its facets | [`schemas/families.schema.json`](../schemas/families.schema.json) |
 | [`data/note-facet-vectors.jsonl`](../data/note-facet-vectors.jsonl) | One facet vector for each note: scores, spreads, confidence, breadth, label | [`schemas/note-facet-vectors.schema.json`](../schemas/note-facet-vectors.schema.json) |
 | [`data/notes.jsonl`](../data/notes.jsonl) | The notes lexicon, one note a line, with aliases | [`schemas/notes.schema.json`](../schemas/notes.schema.json) |
+| [`data/translations.jsonl`](../data/translations.jsonl) | Draft translations of public English fields, one field and locale per line | [`schemas/translations.schema.json`](../schemas/translations.schema.json) |
 | [`docs/changelog-and-versions.md`](../docs/changelog-and-versions.md) | How releases are named |  |
 | [`docs/facet-vectors.md`](../docs/facet-vectors.md) | Scores, spreads, confidence, breadth |  |
 | [`docs/files.md`](../docs/files.md) | This page |  |
 | [`docs/labels.md`](../docs/labels.md) | Labels and tiers |  |
 | [`docs/model.md`](../docs/model.md) | Notes, facets, families and groups |  |
 | [`docs/osmo-crosswalk.md`](../docs/osmo-crosswalk.md) | How the crosswalk was made |  |
+| [`docs/translations.md`](../docs/translations.md) | Translation fields, draft status and English fallback |  |
 | [`schemas/browse-groups.schema.json`](../schemas/browse-groups.schema.json) | Schema of `data/browse-groups.json` |  |
 | [`schemas/facets.schema.json`](../schemas/facets.schema.json) | Schema of `data/facets.json` |  |
 | [`schemas/families.schema.json`](../schemas/families.schema.json) | Schema of `data/families.json` |  |
 | [`schemas/note-facet-vectors.schema.json`](../schemas/note-facet-vectors.schema.json) | Schema of one line of `data/note-facet-vectors.jsonl` |  |
 | [`schemas/notes.schema.json`](../schemas/notes.schema.json) | Schema of one line of `data/notes.jsonl` |  |
+| [`schemas/translations.schema.json`](../schemas/translations.schema.json) | Schema of one line of `data/translations.jsonl` |  |
 
 `MANIFEST.json` holds the SHA-256 hash and size of every other file, so you can check a copy. The data files are plain UTF-8 text. `.jsonl` files hold one JSON object a line.

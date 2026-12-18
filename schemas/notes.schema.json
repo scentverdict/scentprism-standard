@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Note (one line of data/notes.jsonl)",
-  "description": "A note of the lexicon: a smell as people name it, with the aliases that point to it. Basis `set` is a value a person or the Standard's passes wrote; an alias is `decided` by a person or `guessed` by a model.",
+  "description": "A note of the lexicon: a smell as people name it, with the aliases that point to it. Notes and aliases retain their basis. A guessed record names the model and evidence tier.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -58,6 +58,7 @@
           },
           "basis": {
             "enum": [
+              "set",
               "decided",
               "guessed"
             ]
@@ -90,7 +91,19 @@
       }
     },
     "basis": {
-      "const": "set"
+      "enum": [
+        "set",
+        "guessed"
+      ]
+    },
+    "model": {
+      "type": "string"
+    },
+    "model_version": {
+      "type": "string"
+    },
+    "tier": {
+      "type": "string"
     }
   }
 }

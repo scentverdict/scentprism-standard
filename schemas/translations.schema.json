@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ScentPrism draft translation",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "key": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "kind": {
+      "enum": [
+        "note",
+        "browse_group",
+        "facet",
+        "family"
+      ]
+    },
+    "field": {
+      "enum": [
+        "boundary",
+        "definition",
+        "name",
+        "short_label",
+        "summary"
+      ]
+    },
+    "lang": {
+      "enum": [
+        "ar",
+        "de",
+        "es",
+        "fr",
+        "hi",
+        "it",
+        "ja",
+        "ko",
+        "nl",
+        "pl",
+        "pt-BR",
+        "ro",
+        "tr",
+        "zh-Hans"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "en_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "status": {
+      "const": "draft"
+    },
+    "article": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "gender": {
+      "enum": [
+        null,
+        "m",
+        "f",
+        "n",
+        "c"
+      ]
+    },
+    "plural": {
+      "type": "boolean"
+    },
+    "plural_form": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "key",
+    "kind",
+    "field",
+    "lang",
+    "text",
+    "en_sha256",
+    "status",
+    "article",
+    "gender",
+    "plural",
+    "plural_form"
+  ]
+}

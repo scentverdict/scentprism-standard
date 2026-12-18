@@ -1,6 +1,6 @@
 # The model: notes, facets, families and groups
 
-The Standard has 1,858 notes. Each note has a facet vector: 34 scores, one for each facet. Each facet sits in one family. Notes are also gathered into browse groups so a reader can find them. This page shows how the pieces link.
+The Standard has 1,902 notes. Each note has a facet vector: 34 scores, one for each facet. Each facet sits in one family. Notes are also gathered into browse groups so a reader can find them. This page shows how the pieces link.
 
 ```mermaid
 erDiagram
@@ -22,7 +22,7 @@ A note is a smell as people name it, for example `note:rose` (Rose). A note has 
 
 ## Aliases
 
-An alias is another name that points to one note. There are 3,738. Each says who made it: `decided` (a person ruled on it) or `guessed` (a model made it, and the model is named). The note `note:rose` has 124 alias(es), for example "Afghan Rose" (guessed).
+An alias is another name that points to one note. There are 5,723. The basis can be `set` (an editorial entry), `decided` (a person ruled on it) or `guessed` (a model made it, and the model is named). The note `note:rose` has 111 alias(es), for example "A Touch of Rose" (guessed).
 
 ## Families and facets
 

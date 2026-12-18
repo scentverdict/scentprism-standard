@@ -25,7 +25,7 @@ flowchart LR
 
 ## A zero is a value
 
-Every note has all 34 scores. A score of 0 means the model scored the facet as zero. It does not mean the score is missing. In this release 48,537 of 63,172 scores are zero (77%), and none is missing.
+Every note has all 34 scores. A score of 0 means the model scored the facet as zero. It does not mean the score is missing. In this release 49,803 of 64,668 scores are zero (77%), and none is missing.
 
 ## An example
 

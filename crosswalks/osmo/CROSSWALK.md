@@ -6,23 +6,23 @@ Contains information from [The Osmo Scent Taxonomy](https://github.com/osmoai/ta
 
 ## Summary
 
-The crosswalk has 393 mappings.
+The crosswalk has 406 mappings.
 
 | Level | Mappings |
 |---|---|
 | grand family | 11 |
 | subfamily | 45 |
-| descriptor | 70 |
-| example smell | 267 |
+| descriptor | 72 |
+| example smell | 278 |
 
 | How it was matched | Mappings |
 |---|---|
-| Same name as our note | 220 |
-| Same as an alias of our note | 44 |
-| Same as our note once an adjective ending is taken off (Lemony to Lemon) | 73 |
+| Same name as our note | 225 |
+| Same as an alias of our note | 57 |
+| Same as our note once an adjective ending is taken off (Lemony to Lemon) | 68 |
 | Fitted: where most of the notes Osmo files here fall in our scheme | 56 |
 
-Agreement, measured on the 267 Osmo example smells that match one of our notes: our family against Osmo's grand family 48% (128 of 267); our facet against Osmo's subfamily 52% (115 of 223). This is route agreement, not accuracy: Osmo says any subfamily may combine with any grand family, so there is no single right answer to score against. It counts how often our scheme and Osmo's end up in the same place.
+Agreement, measured on the 278 Osmo example smells that match one of our notes: our family against Osmo's grand family 48% (133 of 278); our facet against Osmo's subfamily 52% (126 of 240). This is route agreement, not accuracy: Osmo says any subfamily may combine with any grand family, so there is no single right answer to score against. It counts how often our scheme and Osmo's end up in the same place.
 
 Confidence on a fitted row is the share of Osmo's notes under that term that fall in the match. On a name row it is an ordering of the route (0.9 exact name, 0.8 alias a person decided, 0.6 alias a model guessed or an adjective ending taken off), not a probability. Name matches are the same word, not a checked meaning: Osmo prints no definitions.
 
@@ -36,7 +36,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Animalic | grand family | Amber · Musk · Leather (family) | Fitted: where most of the notes Osmo files here fall in our scheme (6 of 11) | 0.5455 |
+| Animalic | grand family | Amber · Musk · Leather (family) | Fitted: where most of the notes Osmo files here fall in our scheme (6 of 12) | 0.5 |
 
 #### Animalic / Barny/Fecal
 
@@ -81,6 +81,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 |---|---|---|---|---|
 | Egg (Rotten) | example smell | Egg (note) | Same name as our note | 0.9 |
 | Garlic | example smell | Garlic (note) | Same name as our note | 0.9 |
+| Skunk | example smell | Skunk Accord (note) | Same as an alias of our note | 0.6 |
 
 #### Animalic / Yeasty/Fermented
 
@@ -144,7 +145,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Floral | grand family | Floral (family) | Fitted: where most of the notes Osmo files here fall in our scheme (17 of 34) | 0.5 |
+| Floral | grand family | Floral (family) | Fitted: where most of the notes Osmo files here fall in our scheme (18 of 34) | 0.5294 |
 
 #### Floral / Anisic
 
@@ -192,8 +193,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Muguet | subfamily | Floral (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (1 of 2) | 0.5 |
-| Cyclamen Aldehyde | example smell | Cyclamen (note) | Same as an alias of our note | 0.6 |
+| Muguet | subfamily | Floral (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (1 of 1) | 1.0 |
 | Freesia | example smell | Freesia (note) | Same name as our note | 0.9 |
 
 #### Floral / Peachy
@@ -213,7 +213,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Rosy | subfamily | Floral (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (4 of 13) | 0.3077 |
+| Rosy | subfamily | Floral (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (5 of 14) | 0.3571 |
 | Almond Blossom | example smell | Almond Blossom (note) | Same name as our note | 0.9 |
 | Apple Blossom | example smell | Apple Blossom (note) | Same name as our note | 0.9 |
 | Carnation | example smell | Carnation (note) | Same name as our note | 0.9 |
@@ -226,6 +226,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 | Magnolia | example smell | Magnolia (note) | Same name as our note | 0.9 |
 | Peony | example smell | Peony (note) | Same name as our note | 0.9 |
 | Plum Blossom | example smell | Plum Blossom (note) | Same name as our note | 0.9 |
+| Roses | example smell | Rose (note) | Same as an alias of our note | 0.6 |
 
 #### Floral / Spicy
 
@@ -237,8 +238,8 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Violetty/Orris | subfamily | Fruity (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (1 of 1) | 1.0 |
-| Candies (Violet) | example smell | Tutti Frutti (note) | Same as an alias of our note | 0.8 |
+| Violetty/Orris | subfamily | Vanilla (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (1 of 1) | 1.0 |
+| Candies (Violet) | example smell | Sweet Notes (note) | Same as an alias of our note | 0.8 |
 
 #### Floral / White Floral
 
@@ -258,7 +259,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Fruity | grand family | Fruity (family) | Fitted: where most of the notes Osmo files here fall in our scheme (35 of 53) | 0.6604 |
+| Fruity | grand family | Fruity (family) | Fitted: where most of the notes Osmo files here fall in our scheme (36 of 54) | 0.6667 |
 
 #### Fruity / Appley/Peary
 
@@ -374,6 +375,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
 | Cantaloupe | example smell | Cantaloupe (note) | Same name as our note | 0.9 |
+| Honeydew | example smell | Honeydew Melon (note) | Same as an alias of our note | 0.6 |
 | Kiwi | example smell | Kiwi (note) | Same name as our note | 0.9 |
 | Starfruit | example smell | Starfruit (note) | Same name as our note | 0.9 |
 | Watermelon | example smell | Watermelon (note) | Same name as our note | 0.9 |
@@ -453,7 +455,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Herbal | grand family | Green & Aromatic (family) | Fitted: where most of the notes Osmo files here fall in our scheme (13 of 30) | 0.4333 |
+| Herbal | grand family | Green & Aromatic (family) | Fitted: where most of the notes Osmo files here fall in our scheme (14 of 31) | 0.4516 |
 
 #### Herbal / Anisic
 
@@ -483,6 +485,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
 | Immortelle | example smell | Immortelle (note) | Same name as our note | 0.9 |
+| Tagette | example smell | Marigold (note) | Same as an alias of our note | 0.6 |
 
 #### Herbal / Green
 
@@ -557,14 +560,15 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Industrial | grand family | Elemental (family) | Fitted: where most of the notes Osmo files here fall in our scheme (2 of 5) | 0.4 |
+| Industrial | grand family | Sweet & Gourmand (family) | Fitted: where most of the notes Osmo files here fall in our scheme (3 of 6) | 0.5 |
 
 #### Industrial / Chemical/Solventy
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Chemical/Solventy | subfamily | Amber (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (1 of 5) | 0.2 |
+| Chemical/Solventy | subfamily | Vanilla (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (2 of 6) | 0.3333 |
 | Ether (Medical) | example smell | Ether (note) | Same name as our note | 0.9 |
+| Glue | example smell | Glue (note) | Same name as our note | 0.9 |
 | Plastic | example smell | Vinyl (note) | Same as an alias of our note | 0.6 |
 | Rubber (Synthetic) | example smell | Rubber (note) | Same name as our note | 0.9 |
 
@@ -618,7 +622,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 | Algae | example smell | Seaweed (note) | Same as an alias of our note | 0.6 |
 | Iodine | example smell | Iodine (note) | Same name as our note | 0.9 |
 | Ozone | example smell | Ozonic Notes (note) | Same as an alias of our note | 0.8 |
-| Salty | example smell | Salt (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
+| Salty | example smell | Salt (note) | Same as an alias of our note | 0.6 |
 | Seashells | example smell | Sea Shells (note) | Same as an alias of our note | 0.6 |
 | Seaweed | example smell | Seaweed (note) | Same name as our note | 0.9 |
 
@@ -635,21 +639,21 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Sulfury | subfamily | Sulphurous (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (2 of 3) | 0.6667 |
+| Sulfury | subfamily | Sulphurous (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (3 of 4) | 0.75 |
 
 #### Mineral / Wet
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Wet | subfamily | Aquatic (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (3 of 10) | 0.3 |
+| Wet | subfamily | Fruity (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (4 of 11) | 0.3636 |
 | Rain | example smell | Rain (note) | Same name as our note | 0.9 |
-| Water | example smell | Water Accord (note) | Same as an alias of our note | 0.8 |
+| Water | example smell | Aquatic (note) | Same as an alias of our note | 0.8 |
 
 ### Soulful
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Soulful | grand family | Sweet & Gourmand (family) | Fitted: where most of the notes Osmo files here fall in our scheme (6 of 10) | 0.6 |
+| Soulful | grand family | Sweet & Gourmand (family) | Fitted: where most of the notes Osmo files here fall in our scheme (6 of 11) | 0.5455 |
 
 #### Soulful / Greasy
 
@@ -669,10 +673,11 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Starchy | subfamily | Nutty (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (6 of 14) | 0.4286 |
+| Starchy | subfamily | Nutty (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (6 of 15) | 0.4 |
 | Bread | example smell | Bread (note) | Same name as our note | 0.9 |
 | Cereals | example smell | Cereals (note) | Same name as our note | 0.9 |
 | Corn | example smell | Corn (note) | Same name as our note | 0.9 |
+| Dough (Raw Potato) | example smell | Dough (note) | Same name as our note | 0.9 |
 | Popcorn | example smell | Popcorn (note) | Same name as our note | 0.9 |
 | Pretzel | example smell | Pretzel (note) | Same name as our note | 0.9 |
 | Rice (White) | example smell | Rice (note) | Same name as our note | 0.9 |
@@ -729,7 +734,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Gourmand | subfamily | Vanilla (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (6 of 18) | 0.3333 |
+| Gourmand | subfamily | Vanilla (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (7 of 19) | 0.3684 |
 | Brown Sugar | example smell | Brown Sugar (note) | Same name as our note | 0.9 |
 | Cocoa Powder | example smell | Cocoa Powder (note) | Same name as our note | 0.9 |
 | Coumarin | example smell | Coumarin (note) | Same name as our note | 0.9 |
@@ -741,17 +746,17 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 | Praline | example smell | Praline (note) | Same name as our note | 0.9 |
 | Sugar (Burnt) | example smell | Sugar (note) | Same name as our note | 0.9 |
 | Toffee | example smell | Toffee (note) | Same name as our note | 0.9 |
+| Vanilla Beans (Black) | example smell | Vanilla (note) | Same as an alias of our note | 0.6 |
 | Vanillin | example smell | Vanillin (note) | Same name as our note | 0.9 |
 
 #### Sweet/Balsamic / Lactonic
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Lactonic | subfamily | Lactonic (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (3 of 5) | 0.6 |
-| Almond Milk | example smell | Vegetal Milk (note) | Same as an alias of our note | 0.8 |
+| Lactonic | subfamily | Lactonic (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (2 of 4) | 0.5 |
 | Coconut Milk | example smell | Coconut (note) | Same as an alias of our note | 0.8 |
 | Milk | example smell | Milk (note) | Same name as our note | 0.9 |
-| Yogurt | example smell | Buttermilk (note) | Same as an alias of our note | 0.8 |
+| Yogurt | example smell | Yogurt (note) | Same name as our note | 0.9 |
 
 #### Sweet/Balsamic / Liquor-like
 
@@ -779,7 +784,7 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Woody | grand family | Woody & Earthy (family) | Fitted: where most of the notes Osmo files here fall in our scheme (15 of 49) | 0.3061 |
+| Woody | grand family | Woody & Earthy (family) | Fitted: where most of the notes Osmo files here fall in our scheme (18 of 55) | 0.3273 |
 
 #### Woody / Cedarwoody
 
@@ -810,10 +815,12 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Earthy | subfamily | Earthy (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (3 of 5) | 0.6 |
-| Dirt | example smell | Soil Tincture (note) | Same as an alias of our note | 0.6 |
+| Earthy | subfamily | Earthy (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (4 of 7) | 0.5714 |
+| Dirt | example smell | Soil (note) | Same as an alias of our note | 0.6 |
 | Ginger | example smell | Ginger (note) | Same name as our note | 0.9 |
 | Ginseng | example smell | Ginseng (note) | Same name as our note | 0.9 |
+| Mildew | example smell | Mildew (note) | Same name as our note | 0.9 |
+| Radish | example smell | Radish (note) | Same name as our note | 0.9 |
 | Turmeric | example smell | Turmeric (note) | Same name as our note | 0.9 |
 | Vetiver | example smell | Vetiver (note) | Same name as our note | 0.9 |
 
@@ -849,11 +856,13 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Nutty | subfamily | Nutty (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (5 of 7) | 0.7143 |
+| Nutty | subfamily | Nutty (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (7 of 9) | 0.7778 |
 | Grain | example smell | Cereals (note) | Same as an alias of our note | 0.6 |
 | Hazelnut | example smell | Hazelnut (note) | Same name as our note | 0.9 |
 | Peanut (Shells) | example smell | Peanut (note) | Same name as our note | 0.9 |
+| Peanuts (Fresh) | example smell | Peanut (note) | Same as an alias of our note | 0.6 |
 | Pecan | example smell | Pecan (note) | Same name as our note | 0.9 |
+| Pistacchio | example smell | Pistachio (note) | Same as an alias of our note | 0.6 |
 | Sesame | example smell | Sesame (note) | Same name as our note | 0.9 |
 | Truffle (Black) | example smell | Truffle (note) | Same name as our note | 0.9 |
 | Walnut | example smell | Walnut (note) | Same name as our note | 0.9 |
@@ -862,8 +871,9 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Oudy | subfamily | Dry Wood (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (2 of 2) | 1.0 |
-| Cypriol | example smell | Cypriol Oil or Nagarmotha (note) | Same as an alias of our note | 0.8 |
+| Oudy | subfamily | Dry Wood (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (3 of 3) | 1.0 |
+| Cypriol | example smell | Cypriol Oil or Nagarmotha (note) | Same as an alias of our note | 0.6 |
+| Gurjum | example smell | Gurjun Balsam (note) | Same as an alias of our note | 0.6 |
 | Oud | example smell | Oud (note) | Same name as our note | 0.9 |
 
 #### Woody / Peachy
@@ -894,10 +904,11 @@ Each Osmo grand family has its fitted match first, then its subfamilies, each wi
 
 | Osmo term | Level | Our match | How it was matched | Confidence |
 |---|---|---|---|---|
-| Smoldering | subfamily | Smoky (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (2 of 6) | 0.3333 |
+| Smoldering | subfamily | Smoky (facet) | Fitted: where most of the notes Osmo files here fall in our scheme (2 of 7) | 0.2857 |
 | Amber Xtreme | example smell | Amber Xtreme (note) | Same name as our note | 0.9 |
 | Ash | example smell | Ash (note) | Same name as our note | 0.9 |
 | Charcoal (Soot) | example smell | Charcoal (note) | Same name as our note | 0.9 |
+| Gaiacwood | example smell | Guaiac Wood (note) | Same as an alias of our note | 0.6 |
 | Norlimbanol | example smell | Norlimbanol (note) | Same name as our note | 0.9 |
 
 #### Woody / Spicy
@@ -946,6 +957,7 @@ Osmo's descriptors sit outside its family tree, so they are listed together. Onl
 | Creamy | descriptor | Cream (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Cucumbery | descriptor | Cucumber (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Cuminic | descriptor | Cumin (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
+| Doughy | descriptor | Dough (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Dried Fruity | descriptor | Dried Fruits (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Eggy | descriptor | Egg (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Fougery | descriptor | Fougère Accord (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
@@ -967,8 +979,8 @@ Osmo's descriptors sit outside its family tree, so they are listed together. Onl
 | Maply | descriptor | Maple (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Meaty | descriptor | Meat (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Melony | descriptor | Melon (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
-| Milky | descriptor | Milk (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
-| Mossy | descriptor | Moss (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
+| Milky | descriptor | Milk (note) | Same as an alias of our note | 0.6 |
+| Mossy | descriptor | Mossy Notes (note) | Same as an alias of our note | 0.6 |
 | Mushroomy | descriptor | Mushroom (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Nutmeggy | descriptor | Nutmeg (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Oaky | descriptor | Oak (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
@@ -979,18 +991,19 @@ Osmo's descriptors sit outside its family tree, so they are listed together. Onl
 | Papery | descriptor | Paper (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Peanutty | descriptor | Peanut (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Peary | descriptor | Pear (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
-| Peppery | descriptor | Pepper (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
+| Peppery | descriptor | Peppery Notes (note) | Same as an alias of our note | 0.6 |
 | Pineappley | descriptor | Pineapple (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Piney | descriptor | Pine (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Plummy | descriptor | Plum (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Popcorny | descriptor | Popcorn (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
+| Resinous | descriptor | Resins (note) | Same as an alias of our note | 0.6 |
 | Rhubarby | descriptor | Rhubarb (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Ricey | descriptor | Rice (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Saffrony | descriptor | Saffron (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
-| Salty | descriptor | Salt (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
+| Salty | descriptor | Salt (note) | Same as an alias of our note | 0.6 |
 | Shisoic | descriptor | Shiso (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Smoky | descriptor | Smoke (note) | Same as an alias of our note | 0.8 |
-| Soapy | descriptor | Soap (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
+| Soapy | descriptor | Soap (note) | Same as an alias of our note | 0.6 |
 | Sweaty | descriptor | Sweat (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Thymey | descriptor | Thyme (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
 | Tuberosy | descriptor | Tuberose (note) | Same as our note once an adjective ending is taken off (Lemony to Lemon) | 0.6 |
@@ -1010,20 +1023,20 @@ No mapping means no labelled example of ours fell there, or no word of Osmo's is
 
 **Subfamilies with no example of ours (18 of 63):** Animalic Others, Cassis, Citrus Others, Cucumbery/Violet Leaf, Floral Others, Fruity Others, Grassy, Green Others, Green Pineappley, Herbal Others, Industrial/Mechanical Others, Mimosic, Mineral Others, Ozonic/Electric, Sandalwoody, Skin-like, Soulful Others, Woody Others
 
-**Descriptors that are not the name or alias of a note (68 of 138):** Acidic/Sour, Alliaceous, Ambery Sweet, Baby-like, Baked Pastry-like, Banana-like, Basilic/Oreganic, Bittery, Bland/Dull, Butterscotch/Caramellic, Butyric, Camphoraceous, Carnation/Lily-like, Celeric, Cherry-like, Chlorinated/Swimming Pool, Chypriesque, Cinnamic, Coffee-like, Cranberric, Curry-like, Doughy, Electric, Figgy/Tomato Leaf, Fishy/Sea Creatures, Foliaged, Fuel-like, Gassy, Green Pea/Green Beany, Green Spinachy, Hammy, Hay/Tobacco-like, Honey-like, Horsey, Incense Stick-like, Kashmiry/Wooly, Mango-like, Medicinal, Methylic, Mukhalaty, Musty, Overripe, Patchouliesque, Peonic, Perfumey, Plastery/Dusty, Pyrazinic, Raspberric, Resinous, Rooty, Rotten, Rubbery/Olivy, Seediesque, Sesame-like, Slimy, Sooty, Strawberric, Sugary Brown, Sugary White, Tarmacky, Tea-like, Thujony, Toasted, Tomato Pulpy, Tutti Fruity, Ureal, Walnutty/Hazelnutty, Weedy
+**Descriptors that are not the name or alias of a note (66 of 138):** Acidic/Sour, Alliaceous, Ambery Sweet, Baby-like, Baked Pastry-like, Banana-like, Basilic/Oreganic, Bittery, Bland/Dull, Butterscotch/Caramellic, Butyric, Camphoraceous, Carnation/Lily-like, Celeric, Cherry-like, Chlorinated/Swimming Pool, Chypriesque, Cinnamic, Coffee-like, Cranberric, Curry-like, Electric, Figgy/Tomato Leaf, Fishy/Sea Creatures, Foliaged, Fuel-like, Gassy, Green Pea/Green Beany, Green Spinachy, Hammy, Hay/Tobacco-like, Honey-like, Horsey, Incense Stick-like, Kashmiry/Wooly, Mango-like, Medicinal, Methylic, Mukhalaty, Musty, Overripe, Patchouliesque, Peonic, Perfumey, Plastery/Dusty, Pyrazinic, Raspberric, Rooty, Rotten, Rubbery/Olivy, Seediesque, Sesame-like, Slimy, Sooty, Strawberric, Sugary Brown, Sugary White, Tarmacky, Tea-like, Thujony, Toasted, Tomato Pulpy, Tutti Fruity, Ureal, Walnutty/Hazelnutty, Weedy
 
-**Example smells that are not one of our notes (123), by Osmo grand family:**
+**Example smells that are not one of our notes (112), by Osmo grand family:**
 
-- Animalic: Ammonia, Cashmeran Wool, Cat Urine, Deer Musc, Dog (Wet), Fecal, Game, Horsey, Manure, Onion, Skunk, Tonalid, Urine
+- Animalic: Ammonia, Cashmeran Wool, Cat Urine, Deer Musc, Dog (Wet), Fecal, Game, Horsey, Manure, Onion, Tonalid, Urine
 - Citrus: Mandarin Tangerin
-- Floral: Chanel No5, Cosmetic, Iris Blossom, Lily of the Valley=Muguet, OSMO 4467, OSMO 780, Roses, Salicylates, Waterlilies
-- Fruity: Carrot Puree, Eggplant, Fermented, Honeydew, OSMO 391B, Pizza Sauce, Pommegranate, Red Bull, Sauvignon Blanc, Squash, Tomato Juice
+- Floral: Chanel No5, Cosmetic, Cyclamen Aldehyde, Iris Blossom, Lily of the Valley=Muguet, OSMO 4467, OSMO 780, Salicylates, Waterlilies
+- Fruity: Carrot Puree, Eggplant, Fermented, OSMO 391B, Pizza Sauce, Pommegranate, Red Bull, Sauvignon Blanc, Squash, Tomato Juice
 - Green: Cabbage, Fir Tree (Coniferous), Garden, Green Pea/Bean, Hexenyl Acetate cis-3, Horseradish, Leaf (Violet), Pond, Turnip (Cooked), Vegetable, Weed
-- Herbal: Armoise/Artemisia/Wormwood, Chamomille (Blue), Chives, Cleaning Products, Curry Masala, Leek, Methyl Salicylate (Methylic), Mustard, Scallions, Tagette, Tiger Balm, Turpentine/Terpenes
-- Industrial: Bleach (Chlorine), Cold Wax, Diesel, Floor Cleaner, Glue, Ketones, Mercaptans, Paint Thinner, Terpentine/Terpenes, Tert-Butyl Mercaptan (TBM)
+- Herbal: Armoise/Artemisia/Wormwood, Chamomille (Blue), Chives, Cleaning Products, Curry Masala, Leek, Methyl Salicylate (Methylic), Mustard, Scallions, Tiger Balm, Turpentine/Terpenes
+- Industrial: Bleach (Chlorine), Cold Wax, Diesel, Floor Cleaner, Ketones, Mercaptans, Paint Thinner, Terpentine/Terpenes, Tert-Butyl Mercaptan (TBM)
 - Mineral: Anis Seeds, Beef (Raw), Clean Soap, Fish, Fresh Air, Frog, Low Tide, Nitriles, Pharmacy (EU), Pond Snail, Red Meat (Raw), Seabreeze, Shrimp
-- Soulful: Chicken Soup, Dough (Raw Potato), Fat, Ham (Cooked), Pasta, Quinoa, Yarn
-- Sweet/Balsamic: Bakery, Butterscotch/Caramel, Heliotrop Flower, Macademia, Maple Syrup Glaze, OSMO 216, Tobacco Box, Tonalid/Galaxolide, Vanilla Beans (Black)
-- Woody: Barbeque, Bark Moss, Cardboard, Chypriesque (Chypre), Damp, Fennugreek, Fireplace, Gaiacwood, Gurjum, Incense Sticks, Lentil, Mildew, Mold, Mukhalat, OSMO 728, Patchouli, Peanuts (Fresh), Pistacchio, Radish, Roasted Peanuts, Sewage, Shamama, Smoked, Smoked Fish, Sunflower Seeds, Tarmac/Asphalt, Toasted
+- Soulful: Chicken Soup, Fat, Ham (Cooked), Pasta, Quinoa, Yarn
+- Sweet/Balsamic: Almond Milk, Bakery, Butterscotch/Caramel, Heliotrop Flower, Macademia, Maple Syrup Glaze, OSMO 216, Tobacco Box, Tonalid/Galaxolide
+- Woody: Barbeque, Bark Moss, Cardboard, Chypriesque (Chypre), Damp, Fennugreek, Fireplace, Incense Sticks, Lentil, Mold, Mukhalat, OSMO 728, Patchouli, Roasted Peanuts, Sewage, Shamama, Smoked, Smoked Fish, Sunflower Seeds, Tarmac/Asphalt, Toasted
 
 The same list, with Osmo's subfamily labels, is in `unresolved-terms.csv`. Osmo's taxonomy is deliberately wider than perfumery, so many of these are not notes we should hold.
